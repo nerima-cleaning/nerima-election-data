@@ -7398,18 +7398,18 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.59655,
-     35.766135
+     139.618136,
+     35.75923
     ]
    },
    "properties": {
-    "spot_id": 6053,
-    "pano_id": "s_2zKxVgMgHnd3LVN6JR3w",
+    "spot_id": 6052,
+    "pano_id": "s_6T5LXC3-BD7TK6193Hmg",
     "finding": "交差点角の壁に多数のポスターが並んでいた。読めたとおり：山岸一生／藤井ともの／すがわら秀（「秀」の下は判読不可）／村松（姓のみ）／公明党（緑のポスター「物価高対策に全力」など）／生活者ネットワーク（「私らしく生きるための政治」）／日本共産党（「希望をあなたと共に」「Change」、女性のポスター、「介護」のポスターもあり）／社民党（「選択的夫婦別姓・同性婚の実現を」）／青いポスター「バラマキ増税」「小さな安い税」",
     "batch": 85,
     "heading_deg": null,
     "photo_date": "2025-10",
-    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=s_2zKxVgMgHnd3LVN6JR3w"
+    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=s_6T5LXC3-BD7TK6193Hmg"
    }
   },
   {
@@ -7417,18 +7417,18 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.615207,
-     35.747935
+     139.631171,
+     35.753681
     ]
    },
    "properties": {
-    "spot_id": 6077,
-    "pano_id": "sRAlMWauuSXuNlEBiGFixA",
+    "spot_id": 6076,
+    "pano_id": "sRHcEXUSD1rqjxbabPcrpw",
     "finding": "180度方向、スシロー／サンドラッグ前の階段横の白いフェンス／ポールに、顔写真付きの縦ポスターがあった。青地に白字で縦書き「かしまえさお」と読めた。政党名はポスター上部の小さい文字が判読できず不明。他の3方向にはポスター類は見えなかった。ポスター1枚",
     "batch": 85,
     "heading_deg": 180,
     "photo_date": "2025-10",
-    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=sRAlMWauuSXuNlEBiGFixA&heading=180"
+    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=sRHcEXUSD1rqjxbabPcrpw&heading=180"
    }
   },
   {
@@ -7436,18 +7436,18 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.611595,
-     35.74311
+     139.600693,
+     35.756305
     ]
    },
    "properties": {
-    "spot_id": 6093,
-    "pano_id": "sLx9mosYbkGmqu1OAo42pg",
+    "spot_id": 6092,
+    "pano_id": "sM-XNhBMuvXcXrbHKQ3vNw",
     "finding": "270度方向のフェンスに人物の顔のあるポスターが3枚あった。右の1枚は縦書きで「すがわら一秀」と読めた。左の1枚は下部に「自由党」と読める部分があるが氏名は判読不可、中央の緑色の1枚も氏名・政党名は判読不可。遠方のピンク色ののぼりも判読不可。工事現場の掲示は政治ポスターではなかった。ポスター1枚（判読できたもの）",
     "batch": 85,
     "heading_deg": 270,
     "photo_date": "2025-10",
-    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=sLx9mosYbkGmqu1OAo42pg&heading=270"
+    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=sM-XNhBMuvXcXrbHKQ3vNw&heading=270"
    }
   },
   {
@@ -7455,18 +7455,37 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.578879,
-     35.76503
+     139.594694,
+     35.763335
     ]
    },
    "properties": {
-    "spot_id": 6097,
-    "pano_id": "sL1wUmo2XVt1fKj6WLbZwA",
+    "spot_id": 6096,
+    "pano_id": "sLGtgAkPO8j_mxhtQsIxlA",
     "finding": "東〜南東方向のフェンスに2枚。右のポスターは緑の帯に「自民党」、大きく「大江戸線延伸確定」、氏名は「しわだき」と読め、その後に1字あるが不鮮明で断定しない。左のポスターも「大江戸線延伸」をうたう同系統のもので、文中に「東京都計画の…をまとめ、国土交通省との調整に入る！」と読める部分がある。他方向はセイムス薬局ののぼり旗などの商業物のみ。ポスター2枚",
     "batch": 85,
     "heading_deg": null,
     "photo_date": "2025-10",
-    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=sL1wUmo2XVt1fKj6WLbZwA"
+    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=sLGtgAkPO8j_mxhtQsIxlA"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.625481,
+     35.750997
+    ]
+   },
+   "properties": {
+    "spot_id": 6098,
+    "pano_id": "sKtU_FQqagJ_MHZqzw2YFA",
+    "finding": "東方向の石塀に複数枚。「自由民主党 広報板」（自民党、www.jimin.jp）と読めるものが2枚、「やまかあけみ」とひらがなで読めるものが2枚（青地の縦書きとオレンジ地の縦書き）、男性の写真入りで「すがわら」と姓まで読めるものが1枚。南方向からも同じ掲示群が遠くに見えた。西方向はほっともっと等の商業看板のみ。ポスター3枚、広報板2枚",
+    "batch": 85,
+    "heading_deg": null,
+    "photo_date": "2025-10",
+    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=sKtU_FQqagJ_MHZqzw2YFA"
    }
   },
   {
@@ -7481,7 +7500,7 @@
    "properties": {
     "spot_id": 6099,
     "pano_id": "sKcqtqE2OByodF5QIyjMVw",
-    "finding": "東方向の石塀に複数枚。「自由民主党 広報板」（自民党、www.jimin.jp）と読めるものが2枚、「やまかあけみ」とひらがなで読めるものが2枚（青地の縦書きとオレンジ地の縦書き）、男性の写真入りで「すがわら」と姓まで読めるものが1枚。南方向からも同じ掲示群が遠くに見えた。西方向はほっともっと等の商業看板のみ。ポスター3枚、広報板2枚",
+    "finding": "南西方向のブロック塀の緑色ポスターに「公明党」と読め、「1人1万円」「家賃相場の6割」「ガソリン10円」「電気・ガス代」などの文言が読める。氏名は見えなかった。その下の小さい掲示物はごみ出し等の案内らしく、詳細は判読できなかった。他方向はデニーズ、ヤマダデンキ等の商業看板のみ。ポスター1枚",
     "batch": 85,
     "heading_deg": null,
     "photo_date": "2025-10",
@@ -7493,37 +7512,18 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.610451,
-     35.757477
+     139.607577,
+     35.749501
     ]
    },
    "properties": {
-    "spot_id": 6100,
-    "pano_id": "sKFjR6luGSZSgUKqDn5N2Q",
-    "finding": "南西方向のブロック塀の緑色ポスターに「公明党」と読め、「1人1万円」「家賃相場の6割」「ガソリン10円」「電気・ガス代」などの文言が読める。氏名は見えなかった。その下の小さい掲示物はごみ出し等の案内らしく、詳細は判読できなかった。他方向はデニーズ、ヤマダデンキ等の商業看板のみ。ポスター1枚",
-    "batch": 85,
-    "heading_deg": null,
-    "photo_date": "2025-10",
-    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=sKFjR6luGSZSgUKqDn5N2Q"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     139.653936,
-     35.751532
-    ]
-   },
-   "properties": {
-    "spot_id": 6102,
-    "pano_id": "sK6guR5jvKXAyhTG1nTZUQ",
+    "spot_id": 6101,
+    "pano_id": "sKBwM3Kt3gPwRt7br5Y7mg",
     "finding": "西方向のフェンスに「自民党 広報板」が2枚。緑地のものに「しばざき 幹男」、青地のものに「すがわら一秀」と読めた（後者は男性の写真入りで、赤く大きく「すがわら」とも書かれている）。他方向は住宅・飲食店等の商業看板のみ。広報板2枚",
     "batch": 85,
     "heading_deg": null,
     "photo_date": "2025-10",
-    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=sK6guR5jvKXAyhTG1nTZUQ"
+    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=sKBwM3Kt3gPwRt7br5Y7mg"
    }
   },
   {
@@ -26284,18 +26284,18 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.598277,
-     35.751698
+     139.580195,
+     35.766641
     ]
    },
    "properties": {
-    "spot_id": 20384,
-    "pano_id": "31DV903TGmPQ-cszHKkW4g",
+    "spot_id": 20383,
+    "pano_id": "31R42B2DpKTghrsSDtlsEw",
     "finding": "発見。180〜270度方向の緑色の掲示板に「自民党掲示板 責任者 ふじい たかし」とあり、同掲示板に「練馬区議会議員 藤井たかし 自民党」のポスターが2枚貼られていた（うち1枚は下部が切れている）。また、公明党のポスター2枚（「物価高対策に全力」「現役世代の平均年収200万円アップ」など、政党名のみで個人名は見えなかった）も確認した。その脇のオレンジ色ポスターは「石黒た」まで読めたが、残りは掲示板に隠れて判読不可",
     "batch": 284,
     "heading_deg": 270,
     "photo_date": "2025-10",
-    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=31DV903TGmPQ-cszHKkW4g&heading=270"
+    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=31R42B2DpKTghrsSDtlsEw&heading=270"
    }
   },
   {
@@ -26949,18 +26949,18 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.610506,
-     35.753916
+     139.617704,
+     35.763871
     ]
    },
    "properties": {
-    "spot_id": 20954,
-    "pano_id": "0sZMX_dI1-tjf8HqchjOSA",
+    "spot_id": 20953,
+    "pano_id": "0sbcxW_JTzMIqTTXLethEQ",
     "finding": "発見。180〜270度方向のフェンスに肖像写真付きの掲示板ポスター1枚。読めたとおり：氏名「すがわら一秀」（赤地に縦書きの大文字）、標語「命をまもる政治。」、上部「新時代政経フォーラム」「掲示板」「代表 すが…」、連絡先「03(3992)3333」。政党名はこのポスター上に確認できず。肖像左下の小さな縦書き文字は判読不可。同じフェンス左側の青地の横断幕状の掲示は「バラマキ増税の」「小さな政府 安い税金を」と読めた",
     "batch": 292,
     "heading_deg": 270,
     "photo_date": "2025-10",
-    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=0sZMX_dI1-tjf8HqchjOSA&heading=270"
+    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=0sbcxW_JTzMIqTTXLethEQ&heading=270"
    }
   },
   {
@@ -26968,18 +26968,18 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.647163,
-     35.763087
+     139.623898,
+     35.74257
     ]
    },
    "properties": {
-    "spot_id": 20960,
-    "pano_id": "0qzluC_Gg3kdWJIQQu1j1w",
+    "spot_id": 20959,
+    "pano_id": "0rfxUqCjZrjWg0PnNVHkXQ",
     "finding": "発見。0度方向の奥、交差点付近のオレンジ色の柱に人物ポスター1枚。氏名は「すがわら一秀」と読めた。政党名は判読不可（ポスター上部の文字や左側の小さい縦書きは読めず）。同じ付近の白い掲示板2枚は自転車のイラスト等のある公共啓発らしきもので、細部は判読不可（判読不可2基に計上）。緑色の「テニススクール スクール生募集中」の横断幕は商業看板、電柱の「通学路」の緑色の標識と赤い一時停止標識は交通標識。ポスター1枚、判読不",
     "batch": 292,
     "heading_deg": 0,
     "photo_date": "2025-10",
-    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=0qzluC_Gg3kdWJIQQu1j1w&heading=0"
+    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=0rfxUqCjZrjWg0PnNVHkXQ&heading=0"
    }
   },
   {
@@ -26987,18 +26987,18 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.588288,
-     35.76792
+     139.592094,
+     35.749127
     ]
    },
    "properties": {
-    "spot_id": 20962,
-    "pano_id": "0qM4ITnckLc69dHrj6XF3A",
+    "spot_id": 20961,
+    "pano_id": "0qRodEyV3tjNxt6hTPdLyw",
     "finding": "発見。180度方向の塀に人物ポスター1枚。氏名は「山岸一生」、政党名は「立憲民主党」、上部に「衆議院議員」と読めた。赤字のスローガンらしき文字は判読不可。90度方向の壁には神輿のイラストと「神輿」「子ども」らしき文字のある祭りポスターがあったが、政治ポスターではない（細部・主催者等は判読不可）。公園内の小さい白い立て看板は「きれいなまちは…」らしき注意書きで、全文は判読不可、政治ポスターではない。ポスター1枚",
     "batch": 292,
     "heading_deg": 180,
     "photo_date": "2025-10",
-    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=0qM4ITnckLc69dHrj6XF3A&heading=180"
+    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=0qRodEyV3tjNxt6hTPdLyw&heading=180"
    }
   },
   {
@@ -27006,18 +27006,18 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.587101,
-     35.759928
+     139.606741,
+     35.756108
     ]
    },
    "properties": {
-    "spot_id": 20986,
-    "pano_id": "0kIsBMbf_UIAzrRamIcKjg",
+    "spot_id": 20985,
+    "pano_id": "0kNGzXfLXh3824hJzFeCEw",
     "finding": "発見。90度方向、白い壁に女性の顔写真入りのポスター1枚。ズームして上下を傾けて確認し、縦書きの氏名「倉田れいか」を最後の「か」まで読めた。政党名は、ポスター右端の小さな縦書き文字と下部の赤帯の文字が小さく判読できず判読不可。他の3方向にはポスターらしきものなし。ポスター1枚",
     "batch": 292,
     "heading_deg": 90,
     "photo_date": "2025-10",
-    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=0kIsBMbf_UIAzrRamIcKjg&heading=90"
+    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=0kNGzXfLXh3824hJzFeCEw&heading=90"
    }
   },
   {
@@ -27025,18 +27025,18 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.630747,
-     35.73636
+     139.637709,
+     35.743334
     ]
    },
    "properties": {
-    "spot_id": 20988,
-    "pano_id": "0k52Zk5joa_s55V3Cp8vvA",
+    "spot_id": 20987,
+    "pano_id": "0k8wYMsYViWHSmsQOs1aZA",
     "finding": "発見。0度方向の遠方、白い住宅のフェンスにピンク色のポスターが2枚程度。中央へ寄せてズームした結果、右側の1枚に顔写真と縦書きの「れいか」が読めた。姓と政党名は、ポスター上部・右端の文字が小さく、フェンスや電柱にも遮られて判読できず。「倉田」とはこのパノラマでは読めていないため、推測で補わない。左側のもう1枚もピンク色の同系のポスターに見えたが、文字は判読不可（判読不可1点に計上）。90度・180度・270度方向",
     "batch": 292,
     "heading_deg": 0,
     "photo_date": "2025-10",
-    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=0k52Zk5joa_s55V3Cp8vvA&heading=0"
+    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=0k8wYMsYViWHSmsQOs1aZA&heading=0"
    }
   },
   {
@@ -27044,18 +27044,18 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.613955,
-     35.74295
+     139.616353,
+     35.76128
     ]
    },
    "properties": {
-    "spot_id": 21004,
-    "pano_id": "0gBLF-syKRkIlQzCPxDWcg",
+    "spot_id": 21003,
+    "pano_id": "0gaQhwOA98d0FBPbgN5LVg",
     "finding": "発見。90度付近、ベージュ色の住宅のフェンスに並んだ3枚をズームして判読。(1)池尻成二 — 政党名は判読不可。(2)山岸一生 — 立憲民主党（「衆議院議員」の表示あり）。(3)藤井とものり — 政党名は判読不可。同じ方向の「好評分譲」は不動産の商業看板。ポスター3枚",
     "batch": 292,
     "heading_deg": 90,
     "photo_date": "2025-10",
-    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=0gBLF-syKRkIlQzCPxDWcg&heading=90"
+    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=0gaQhwOA98d0FBPbgN5LVg&heading=90"
    }
   },
   {
@@ -27063,18 +27063,18 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.624852,
-     35.74252
+     139.595072,
+     35.77435
     ]
    },
    "properties": {
-    "spot_id": 21010,
-    "pano_id": "0eGoV_PyxpueHVtm4C7PQw",
+    "spot_id": 21009,
+    "pano_id": "0eTd_mp3UIcb1flDWMwHVg",
     "finding": "発見。北西方向（約330度）の塀・壁に政治ポスターらしきものが複数枚並んでいた。左端の単独の人物ポスター1枚：縦書きで「高井たかし」と読めた。政党名は判読不可。中央の壁に並ぶ4枚：左2枚は同一人物のポスター、右2枚は2人が写ったポスターだが、氏名・政党名はいずれも判読不可（最大までズームしても文字がぼやけて読めず）。そのほか、電柱付近や左下にも小さなポスターらしきものが数枚見えたが、氏名・政党名は判読不可（枚数不",
     "batch": 292,
     "heading_deg": 330,
     "photo_date": "2025-10",
-    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=0eGoV_PyxpueHVtm4C7PQw&heading=330"
+    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=0eTd_mp3UIcb1flDWMwHVg&heading=330"
    }
   },
   {
@@ -29248,18 +29248,18 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.618029,
-     35.734542
+     139.602142,
+     35.734322
     ]
    },
    "properties": {
-    "spot_id": 23047,
-    "pano_id": "d0kkYn42qe71_OejQfNa8g",
+    "spot_id": 23046,
+    "pano_id": "d49Sidzb8RBxKhJ_6Bgslw",
     "finding": "発見。山陽第一駐車場のフェンスに自民党広報板のポスター計3枚。(1)2人並びのポスター1枚：「しばさき幹男」と読めた。もう1人の氏名は「信」の字が見える程度で判読不可。(2)「田中よしゆき」1枚。顔は白飛び気味だが氏名は読めた。(3)赤い縦長ポスター1枚：「すがわら」まで読めたが、続きの氏名・所属等は判読不可。ポスター3枚。ほかにフェンス奥の小さい紙1枚があり、判読不可だった（判読不可・内数1点）。",
     "batch": 321,
     "heading_deg": null,
     "photo_date": "2025-09",
-    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=d0kkYn42qe71_OejQfNa8g"
+    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=d49Sidzb8RBxKhJ_6Bgslw"
    }
   },
   {
@@ -29267,18 +29267,18 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.602698,
-     35.741211
+     139.614801,
+     35.73682
     ]
    },
    "properties": {
-    "spot_id": 23057,
-    "pano_id": "cqLsaHGkVuZVpOw-rPBOlg",
+    "spot_id": 23056,
+    "pano_id": "cqPaeAwAj8lCnrrEjk3PIA",
     "finding": "発見。緑色の建物の塀・フェンスに顔写真ポスター群、計10枚。上段（コンクリート塀）：「村松」×2枚、「吹田」×1枚、氏名判読不可の顔写真×1枚、「藤井」＋青帯のひらがな名×3枚。下段（緑色フェンス）：「吹田」×1枚、「藤井」＋青帯のひらがな名×1枚。上段右端：文字のみの白地ポスター（赤文字）×1枚で判読不可。「藤井」のひらがな名は「とものり」らしきものが見えたが、「たものり」との区別がつかず断定しない。「村松」「",
     "batch": 321,
     "heading_deg": null,
     "photo_date": "2025-09",
-    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=cqLsaHGkVuZVpOw-rPBOlg"
+    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=cqPaeAwAj8lCnrrEjk3PIA"
    }
   },
   {
@@ -29286,18 +29286,18 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.597643,
-     35.735292
+     139.620586,
+     35.734091
     ]
    },
    "properties": {
-    "spot_id": 23064,
-    "pano_id": "cjaM2gzEmFixVJuBDl-dAg",
+    "spot_id": 23063,
+    "pano_id": "ckJShxagz60yMHivrKxOPA",
     "finding": "発見。物置に自民党ポスター2枚（同一内容）。読めた文言：「練馬区議会自民党の提案が実現!!」「区立小中学校 給食費無償化へ（第2子から）」「救急救命センターが区内に正式開設!!（3月20日から）」。ポスター下部の2人の肖像と小さな文字はズームしても判読できず、氏名は不明。ポスター2枚。",
     "batch": 321,
     "heading_deg": null,
     "photo_date": "2025-09",
-    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=cjaM2gzEmFixVJuBDl-dAg"
+    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=ckJShxagz60yMHivrKxOPA"
    }
   },
   {
@@ -29305,18 +29305,18 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.60881,
-     35.736142
+     139.599641,
+     35.731523
     ]
    },
    "properties": {
-    "spot_id": 23105,
-    "pano_id": "cA_YX7EAd49c7sCgP8-rvw",
+    "spot_id": 23104,
+    "pano_id": "cAbQx0zlpAB9mQcnPjuxrw",
     "finding": "発見。建物入口のフェンスにポスター計3枚。左から「前川あきお」1枚、「すがわら」（上部に「すがわら一秀」と表示）2枚。政党名は判読不可。ポスター3枚。",
     "batch": 321,
     "heading_deg": null,
     "photo_date": "2025-09",
-    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=cA_YX7EAd49c7sCgP8-rvw"
+    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=cAbQx0zlpAB9mQcnPjuxrw"
    }
   },
   {
@@ -29324,18 +29324,18 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.616469,
-     35.733634
+     139.597135,
+     35.745839
     ]
    },
    "properties": {
-    "spot_id": 23108,
-    "pano_id": "c8Fo3XXNej7sFAcksx-I8Q",
+    "spot_id": 23107,
+    "pano_id": "c8dIOELwc2QVO8WHDRAt8A",
     "finding": "発見。フェンスに政治ポスター計3枚。「藤井とものり」2枚、「山岸一生」1枚。ポスター下部の小さい文字はぼやけて政党名は判読できなかった。ポスター3枚。",
     "batch": 321,
     "heading_deg": null,
     "photo_date": "2025-09",
-    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=c8Fo3XXNej7sFAcksx-I8Q"
+    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=c8dIOELwc2QVO8WHDRAt8A"
    }
   },
   {
@@ -29343,18 +29343,18 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.61714,
-     35.741556
+     139.614385,
+     35.732973
     ]
    },
    "properties": {
-    "spot_id": 23111,
-    "pano_id": "c1YwjyPweh9IOxzRcEPfGg",
+    "spot_id": 23110,
+    "pano_id": "c50hMhbBGsvy3QZPl950mw",
     "finding": "発見。道路沿いの掲示板2基。上段は2基とも「藤井とものり（立憲民主党）」で計2枚。下段にはポスターが重なって貼られており、「山岸」と読める文字と藤井とものりの文字が見えたが、重なり・破れ・横倒れのため下段の枚数と山岸氏のフルネームは断定できない。右側掲示板の下段の破れたポスター1枚は氏名・政党名とも判読不可（判読不可・内数1点）。ポスター2枚。",
     "batch": 321,
     "heading_deg": null,
     "photo_date": "2025-09",
-    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=c1YwjyPweh9IOxzRcEPfGg"
+    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=c50hMhbBGsvy3QZPl950mw"
    }
   },
   {
@@ -30141,18 +30141,18 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.604151,
-     35.740996
+     139.618856,
+     35.737517
     ]
    },
    "properties": {
-    "spot_id": 23927,
-    "pano_id": "QU04qvroKyxGjos9stmGXQ",
+    "spot_id": 23926,
+    "pano_id": "QUnrKAMvEj8HUr4UuIp8TA",
     "finding": "発見。0度方向のフェンスにポスター群があり、最大までズームして読めたとおり次のとおり。やまか あけみ（自民党）「『生涯福祉』実現の都政」2枚、笠原ともこ（自民党 広報板）1枚、自民党 広報板（www.jimin.jp、個人名なし）1枚、すがわら一秀（広報板、左端で一部切れているが「すがわら」「ら一秀」と読める。政党名は見えず）1枚、沢村信太郎1枚。その右に「藤井」と読めるポスターが重なって見えたが、フルネーム・政",
     "batch": 333,
     "heading_deg": 0,
     "photo_date": "2025-09",
-    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=QU04qvroKyxGjos9stmGXQ&heading=0"
+    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=QUnrKAMvEj8HUr4UuIp8TA&heading=0"
    }
   },
   {
@@ -30939,18 +30939,18 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.615364,
-     35.732556
+     139.615082,
+     35.739629
     ]
    },
    "properties": {
-    "spot_id": 24708,
-    "pano_id": "Eqp-HhapYaGE9o-8XnYO9A",
+    "spot_id": 24707,
+    "pano_id": "EsiuC7tGpBOnWz6qIIOQ0w",
     "finding": "発見。約105度方向（90度〜180度の間）、茶色いレンガ造りの建物（「アンジェルテ」と読める建物）のフェンス・塀に顔写真入りのポスター1枚。黄色い服の人物の顔写真で、下部に「日本共産党」と読めた。人物の氏名は最大ズームでもぼやけて判読できず。ポスター1枚。その右隣の商業の賃貸ポスター1枚（「0円」「子育て中」「好評受…」）は政治ポスターではない。",
     "batch": 344,
     "heading_deg": 105,
     "photo_date": "2025-09",
-    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Eqp-HhapYaGE9o-8XnYO9A&heading=105"
+    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=EsiuC7tGpBOnWz6qIIOQ0w&heading=105"
    }
   },
   {
@@ -30958,18 +30958,18 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.603846,
-     35.73198
+     139.601014,
+     35.73377
     ]
    },
    "properties": {
-    "spot_id": 24742,
-    "pano_id": "EMeG4hosucu2qiGuF4cmLw",
+    "spot_id": 24741,
+    "pano_id": "ENqZSDBotEvy6Rk-aRGpWw",
     "finding": "発見。90度方向（東側、畑のフェンス）に政治ポスターが少なくとも4枚。(1)女性の顔写真入りポスター1枚＝下部に「日本共産党」と判読できた。顔の横の縦書きの氏名は最大ズームでも判読不可。(2)その隣の白地のポスター1枚＝赤い縦書きで「日本共産党」と読める文字あり、その他の文言は判読不可。ポスター2枚。(3)さらに奥の青文字・赤文字の縦看板2枚＝文字判読不可（判読不可の内数2点）。0度方向には資源集団回収場所の黄色",
     "batch": 344,
     "heading_deg": 90,
     "photo_date": "2025-09",
-    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=EMeG4hosucu2qiGuF4cmLw&heading=90"
+    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=ENqZSDBotEvy6Rk-aRGpWw&heading=90"
    }
   },
   {
@@ -30977,18 +30977,18 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.605753,
-     35.741951
+     139.602124,
+     35.733738
     ]
    },
    "properties": {
-    "spot_id": 24754,
-    "pano_id": "EC_nzVhySgTU7bHKvNOzpQ",
+    "spot_id": 24753,
+    "pano_id": "EDS8R3XBBnrgPET0eG0_oQ",
     "finding": "発見。180度方向のフェンスに政治ポスター3枚が並んでいた（中央に寄せてズームした際の向きは208度付近）。左から、(1)「成果で応える。」「自民党」と読めるポスター1枚（上部の氏名は判読できず）、(2)「田中よしゆき」「自民党」と読めるポスター1枚、(3)「すがわら一秀」（縦書き・赤地）と読めるポスター1枚で、左側に「命を守る政治」と読める縦書きがあった。ポスター3枚。0度・90度・270度方向に政治ポスターは",
     "batch": 344,
     "heading_deg": 180,
     "photo_date": "2025-09",
-    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=EC_nzVhySgTU7bHKvNOzpQ&heading=180"
+    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=EDS8R3XBBnrgPET0eG0_oQ&heading=180"
    }
   },
   {
@@ -30996,18 +30996,18 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.618862,
-     35.736088
+     139.601324,
+     35.725657
     ]
    },
    "properties": {
-    "spot_id": 24767,
-    "pano_id": "DvcQEMsPCvYFQ7noHDZwJA",
+    "spot_id": 24766,
+    "pano_id": "Dvq474vpaaGMKu8u8c31Eg",
     "finding": "発見。90度方向、道路角の両面掲示板に同一ポスター2枚（表裏各1枚）。顔写真付きで、青地に白文字の縦書きで氏名「藤井とものり」と読めた。政党名やその他の文言は小さくて読めなかった。ポスター2枚。180度方向の左端には同じ掲示板が横から見えているが、重複カウントしていない。",
     "batch": 344,
     "heading_deg": 90,
     "photo_date": "2025-09",
-    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=DvcQEMsPCvYFQ7noHDZwJA&heading=90"
+    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Dvq474vpaaGMKu8u8c31Eg&heading=90"
    }
   },
   {
@@ -32383,18 +32383,18 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.587156,
-     35.735241
+     139.585942,
+     35.728371
     ]
    },
    "properties": {
-    "spot_id": 25922,
-    "pano_id": "zbJk0zmyj8m8f6c86TPTmQ",
+    "spot_id": 25921,
+    "pano_id": "zbQdvVcApmwo2fKV4e4eaQ",
     "finding": "発見。90度方向の白い塀に、緑色のポスター1枚。顔写真入りで、氏名「田中 よしゆき」、政党名「自民党」と読めた。上部の小さい文字は判読不可。同じ塀の左側の赤白の看板は不動産の入居受付のもので、政治ポスターではない。ポスター1枚。",
     "batch": 361,
     "heading_deg": 90,
     "photo_date": "2025-06",
-    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=zbJk0zmyj8m8f6c86TPTmQ&heading=90"
+    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=zbQdvVcApmwo2fKV4e4eaQ&heading=90"
    }
   },
   {
@@ -32402,18 +32402,18 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.571678,
-     35.744135
+     139.583599,
+     35.734462
     ]
    },
    "properties": {
-    "spot_id": 25925,
-    "pano_id": "zZo6a8KHn190wrgDrHQd0A",
+    "spot_id": 25924,
+    "pano_id": "zaFoSpv1uyjxYMf6zyFEPw",
     "finding": "発見。90度方向の電柱横に、緑色のポスター1枚。政党名「公明党」、文言「物価高対策に全力」「1人1万円」「家賃相場の6割」「ガソリン10円」「電気・ガス代」と読めた。氏名は読めず（左下の小さい文字は判読不可）。ほかに店舗の縦看板（質屋 マルイチなど）があったが、政治ポスターではない。ポスター1枚。",
     "batch": 361,
     "heading_deg": 90,
     "photo_date": "2025-06",
-    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=zZo6a8KHn190wrgDrHQd0A&heading=90"
+    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=zaFoSpv1uyjxYMf6zyFEPw&heading=90"
    }
   },
   {
@@ -32421,18 +32421,18 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.583834,
-     35.746586
+     139.582404,
+     35.720945
     ]
    },
    "properties": {
-    "spot_id": 25932,
-    "pano_id": "zYX14E0D2ipFLnWMNZhjxg",
+    "spot_id": 25931,
+    "pano_id": "zYbw9mSr2c8Dm3UILQ2hqg",
     "finding": "発見。吉祥寺通り。180度方向の塀にポスター2枚。ピンク色のポスターに「0円 子育て…」、青色のポスターに「平均年収 200万円アップ」とあり、2枚とも下部に「公明党」と読めた。氏名は見えず。同じ2枚は270度方向の左端にも見えた。ポスター2枚。",
     "batch": 361,
     "heading_deg": 180,
     "photo_date": "2025-06",
-    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=zYX14E0D2ipFLnWMNZhjxg&heading=180"
+    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=zYbw9mSr2c8Dm3UILQ2hqg&heading=180"
    }
   },
   {
@@ -32440,18 +32440,18 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.568457,
-     35.736697
+     139.576976,
+     35.732657
     ]
    },
    "properties": {
-    "spot_id": 25973,
-    "pano_id": "zFQF4AwpzDpYAmb1fz4Kow",
+    "spot_id": 25972,
+    "pano_id": "zFY7Jt4ETs5qW-cUrCt-mg",
     "finding": "発見。フェンス沿いに複数の政治ポスター。都民ファーストの会の広報板1枚：「都民ファーストの会」「都民ファーストの都政を！」、右上の欄に「村松一希」、肖像の署名は「小池百合子」と読めた。すがわら一秀の広報板1枚：「すがわら一秀」「命をまもる政治」。政党名はこのポスター上には見えなかった。立憲民主党の2連ポスター2枚：上段「もりや たかし」、下段「長妻 昭」、下部に「立憲民主党 山岸一生」、文言「時代を共に動かそう。",
     "batch": 361,
     "heading_deg": null,
     "photo_date": "2025-06",
-    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=zFQF4AwpzDpYAmb1fz4Kow"
+    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=zFY7Jt4ETs5qW-cUrCt-mg"
    }
   },
   {
@@ -32459,18 +32459,37 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.571309,
-     35.756619
+     139.567646,
+     35.760632
     ]
    },
    "properties": {
-    "spot_id": 25975,
-    "pano_id": "zEfFjHLSnYzH4UcalTLqsQ",
+    "spot_id": 25974,
+    "pano_id": "zFAOpjngIT1i1WDfTlLr-g",
     "finding": "発見。南側の塀に政治ポスターが多数並んでいた。オレンジ色ポスター3枚（同一デザイン）：上段「江崎」、下段「神谷」まで読めた。下の名前・政党名は判読不可。青・白ポスター1枚：「藤井とものり」「立憲民主党」、下段「山岸一生」と読めた。ピンク・青ポスター2枚（同一デザイン）：「やまぎし一生」「ふるやま恵子」「立憲民主党」と読めた。ピンク・青ポスター1枚：下段「吉良よし子」「日本共産党」と読めた。上段の人物名は「とや」と",
     "batch": 361,
     "heading_deg": null,
     "photo_date": "2025-06",
-    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=zEfFjHLSnYzH4UcalTLqsQ"
+    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=zFAOpjngIT1i1WDfTlLr-g"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.583979,
+     35.746783
+    ]
+   },
+   "properties": {
+    "spot_id": 25981,
+    "pano_id": "zBU_zRVTFOJgx_ezjjLNGQ",
+    "finding": "発見。東京都議会議員選挙（練馬区選挙区）のポスター掲示場（51-7、練馬区選挙管理委員会）。投票日は6月22日（日）、午前7時〜午後8時と読めた。番号21〜15のポスターを確認。上段：21 おじま こうへい、20 しばさき幹男、19 うえまあつこ（再生の道）、18 なべおか幸則、17 山口花、16 小林けんじ、15 わかたび啓太（日本維新の会）。下段：21 ふるやま（下の名前は判読不可）、20 やまかあけみ、19",
+    "batch": 361,
+    "heading_deg": null,
+    "photo_date": "2025-06",
+    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=zBU_zRVTFOJgx_ezjjLNGQ"
    }
   },
   {
@@ -32485,30 +32504,11 @@
    "properties": {
     "spot_id": 25982,
     "pano_id": "zB5OrpyKMIHCJj4Is5NX0A",
-    "finding": "発見。東京都議会議員選挙（練馬区選挙区）のポスター掲示場（51-7、練馬区選挙管理委員会）。投票日は6月22日（日）、午前7時〜午後8時と読めた。番号21〜15のポスターを確認。上段：21 おじま こうへい、20 しばさき幹男、19 うえまあつこ（再生の道）、18 なべおか幸則、17 山口花、16 小林けんじ、15 わかたび啓太（日本維新の会）。下段：21 ふるやま（下の名前は判読不可）、20 やまかあけみ、19",
-    "batch": 361,
-    "heading_deg": null,
-    "photo_date": "2025-06",
-    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=zB5OrpyKMIHCJj4Is5NX0A"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     139.572616,
-     35.736053
-    ]
-   },
-   "properties": {
-    "spot_id": 25983,
-    "pano_id": "zAzidXiUXBIJ6ZByRsbWLw",
     "finding": "発見。270度方向の塀に縦長のポスター1枚。上段：小林けんじ（公明党）、下段：川村（下の名前は判読不可）。ポスター1枚。ほかに判読不可（内数1点）：下段「川村」の下の名前。",
     "batch": 361,
     "heading_deg": 270,
     "photo_date": "2025-06",
-    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=zAzidXiUXBIJ6ZByRsbWLw&heading=270"
+    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=zB5OrpyKMIHCJj4Is5NX0A&heading=270"
    }
   },
   {
@@ -32896,18 +32896,18 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.568078,
-     35.721827
+     139.57439,
+     35.760154
     ]
    },
    "properties": {
-    "spot_id": 26297,
-    "pano_id": "xV_WlDS6ymwTP3F-Gb1y4w",
+    "spot_id": 26296,
+    "pano_id": "xVanmiQGvuoK1iQFifEVNw",
     "finding": "発見。0度方向、駐車場のブロック塀とフェンス沿いに複数の政治ポスターが貼られていた。壁面左（青・白）：「やまぎし一生」「おくむらまさふみ」「立憲民主党」（小さい肩書きの文字は判読不可）。壁面右（白・緑）：「わかたび」（名は判読不可）「吉村」（名は判読不可）「日本維新の会」。フェンス奥の立て看板（青・白／ピンク）：上段「小林けんじ」「公明党」、下段「川村ゆうだい」（「川村」の下の小さいひらがなで読めたとおり）。ポス",
     "batch": 366,
     "heading_deg": 0,
     "photo_date": "2025-06",
-    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=xV_WlDS6ymwTP3F-Gb1y4w&heading=0"
+    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=xVanmiQGvuoK1iQFifEVNw&heading=0"
    }
   },
   {
@@ -32915,18 +32915,18 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.568312,
-     35.723672
+     139.570709,
+     35.746038
     ]
    },
    "properties": {
-    "spot_id": 26326,
-    "pano_id": "xNJ27GrC3pfrQt0LeC9N5Q",
+    "spot_id": 26325,
+    "pano_id": "xNMz_FmQbj5EMYhApzcDVQ",
     "finding": "発見。180度方向、駐車場のフェンスに人物入りのポスター・広報板が5枚並んでいた。(1)上部「すがわら一秀 広報板」、男性の顔写真に「すがわら一秀」、女性の顔写真に「小川けいこ」、下部に「新しい風を、東京に！」。(2)上部「自民党 広報板」、右端の縦書きで「しはさき幹男」と読めた（漢字・ひらがなの区別や左側の氏名の細部は判読できなかった）、下部に「伝統・文化を守り、練馬を…」と読めたが続きは判読できなかった。(3",
     "batch": 366,
     "heading_deg": 180,
     "photo_date": "2025-06",
-    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=xNJ27GrC3pfrQt0LeC9N5Q&heading=180"
+    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=xNMz_FmQbj5EMYhApzcDVQ&heading=180"
    }
   },
   {
@@ -32934,18 +32934,18 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.575993,
-     35.751016
+     139.572381,
+     35.73133
     ]
    },
    "properties": {
-    "spot_id": 26331,
-    "pano_id": "xKxe9MQIBy056fKnQhx1MA",
+    "spot_id": 26330,
+    "pano_id": "xKy1x8SEEZWuEXMoecXIrA",
     "finding": "発見。都道245号沿い、関町珈琲店付近のフェンスに、90度方向（110〜125度に向け直してズーム）で次の2枚を確認した。(1)赤地の縦長ポスター。眼鏡の男性の顔写真と、青い縦文字で「しばざき幹男」と読めた。政党名・肩書きらしき小文字は判読不可。(2)男性がマイクを持ち手を挙げた写真のポスター。大きな白文字で「成果で応える。」と読めた。上部の緑帯と下部の小文字は判読不可のため、このポスターの氏名・政党名は不明。ポ",
     "batch": 366,
     "heading_deg": 90,
     "photo_date": "2025-06",
-    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=xKxe9MQIBy056fKnQhx1MA&heading=90"
+    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=xKy1x8SEEZWuEXMoecXIrA&heading=90"
    }
   },
   {
@@ -32953,18 +32953,18 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.582692,
-     35.746665
+     139.58276,
+     35.736705
     ]
    },
    "properties": {
-    "spot_id": 26340,
-    "pano_id": "xI9NZKP6lGQ-0IrdNE7QgA",
+    "spot_id": 26339,
+    "pano_id": "xIOpUGEceYE0-LlqaBr1pg",
     "finding": "発見。0度・90度方向の道路脇に「東京都議会議員選挙（練馬区選挙区）ポスター掲示場」と書かれた選挙ポスター掲示板があった。掲示板の右端の案内には「投票日 6月22日（日）」「投票時間 午前7時～午後8時」と読めた。斜めからの撮影で木漏れ日があり、政党名はいずれのポスターも判読できなかった。氏名は、読めたとおり次のとおり。番号は掲示板下部の枠番号に対応する。16番：上段「わかた」と読める（続きは判読不可）、下段「小",
     "batch": 366,
     "heading_deg": 0,
     "photo_date": "2025-06",
-    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=xI9NZKP6lGQ-0IrdNE7QgA&heading=0"
+    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=xIOpUGEceYE0-LlqaBr1pg&heading=0"
    }
   },
   {
@@ -38102,6 +38102,25 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     139.576321,
+     35.727005
+    ]
+   },
+   "properties": {
+    "spot_id": 29091,
+    "pano_id": "hJegYXY1NC5AZ92JJJexig",
+    "finding": "発見。0度方向（約12度）の遠方のフェンス掲示板に、緑のポスターが複数枚ありました。読めたとおり：田中よしゆき、自民党。同じ掲示板の下段の小さいポスター群は判読不可でした。90度・180度・270度は薬局・保育室などの店舗看板と道路標識のみで、政治ポスターは見えませんでした。なお左端の保育室のポスターは店舗広告で、氏名・政党は読めませんでした。ポスター1枚",
+    "batch": 405,
+    "heading_deg": 0,
+    "photo_date": "2025-06",
+    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=hJegYXY1NC5AZ92JJJexig&heading=0"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      139.570257,
      35.727612
     ]
@@ -38109,30 +38128,11 @@
    "properties": {
     "spot_id": 29092,
     "pano_id": "hJRhN8wDVpJQUvlLtKNGGg",
-    "finding": "発見。0度方向（約12度）の遠方のフェンス掲示板に、緑のポスターが複数枚ありました。読めたとおり：田中よしゆき、自民党。同じ掲示板の下段の小さいポスター群は判読不可でした。90度・180度・270度は薬局・保育室などの店舗看板と道路標識のみで、政治ポスターは見えませんでした。なお左端の保育室のポスターは店舗広告で、氏名・政党は読めませんでした。ポスター1枚",
-    "batch": 405,
-    "heading_deg": 0,
-    "photo_date": "2025-06",
-    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=hJRhN8wDVpJQUvlLtKNGGg&heading=0"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     139.566661,
-     35.757489
-    ]
-   },
-   "properties": {
-    "spot_id": 29093,
-    "pano_id": "hIJhSleKvp0hZkADGWhnvg",
     "finding": "発見。270〜330度方向に選挙ポスター掲示板（右端に「6月22日」と見える）がありました。読めた氏名は次のとおりで、政党名は一部を除き判読できませんでした。上段：おじま、しばさき幹男、うえま、なべおか幸樹、山口花、小林けんじ、わかた（おじま・うえま・わかたは姓のみ読め、下の名前は判読不可）。下段：ふるやま（立憲民主党）、やまか、たぐちゆうり（れいわ）、村松一希（都民ファーストの会）、とや、江崎、小川、井上ともの",
     "batch": 405,
     "heading_deg": 330,
     "photo_date": "2025-06",
-    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=hIJhSleKvp0hZkADGWhnvg&heading=330"
+    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=hJRhN8wDVpJQUvlLtKNGGg&heading=330"
    }
   },
   {
@@ -38140,18 +38140,18 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.568079,
-     35.746837
+     139.582768,
+     35.71917
     ]
    },
    "properties": {
-    "spot_id": 29100,
-    "pano_id": "hGjs_1oje4tIcugm6lMwag",
+    "spot_id": 29099,
+    "pano_id": "hGkvrrk6av6BgqhDaX--Pw",
     "finding": "発見。0度方向（吉祥寺通り）の右側、建物前のブロック塀に並んだ広報板2枚を確認し、ズームして判読しました。いずれも上部に「自民党 広報板」とあり、「www.jimin.jp」「自民党」と読めました。氏名は読めませんでした（左の広報板には氏名にあたる文字は見えず、右の広報板は赤いポスターが重なっており、その赤いポスターの文字は判読不可でした。「防災」らしき文字が一部見えましたが断定しません）。90・180・270度",
     "batch": 405,
     "heading_deg": 0,
     "photo_date": "2025-06",
-    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=hGjs_1oje4tIcugm6lMwag&heading=0"
+    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=hGkvrrk6av6BgqhDaX--Pw&heading=0"
    }
   },
   {
@@ -38159,18 +38159,18 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.58006,
-     35.730568
+     139.571491,
+     35.751676
     ]
    },
    "properties": {
-    "spot_id": 29113,
-    "pano_id": "hAedKskmlw4VgGeo8a6JZA",
+    "spot_id": 29112,
+    "pano_id": "hBUpEBVONJtPoSkaJutm6Q",
     "finding": "発見。180度方向に選挙ポスター掲示板があり、1〜21番の枠はすべて白紙で、ポスターの貼付はありませんでした。右端の小さな掲示に「投票日 6月22日」と読める文字がありましたが、氏名・政党名は確認できませんでした。他の3方向にポスター類は見えませんでした。掲示板1基",
     "batch": 405,
     "heading_deg": 180,
     "photo_date": "2025-06",
-    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=hAedKskmlw4VgGeo8a6JZA&heading=180"
+    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=hBUpEBVONJtPoSkaJutm6Q&heading=180"
    }
   },
   {
@@ -38178,18 +38178,18 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.574064,
-     35.731368
+     139.581699,
+     35.733657
     ]
    },
    "properties": {
-    "spot_id": 29125,
-    "pano_id": "h72zsITOYpl5i_dSM_R78g",
+    "spot_id": 29124,
+    "pano_id": "h7XznTRH35XI6ddt2Vb9Hg",
     "finding": "発見。270度方向のフェンス沿いにポスターが複数枚並んでいました。中央の1枚に縦書きで「すがわら一秀」と読めました。政党名はこのポスターでは判読できませんでした。隣には「成果で応える。」のポスター、「0円 子育て」と書かれ下部に「公明党」と読めるポスターもありましたが、そのポスターの氏名は判読できませんでした。ほかの数枚や、北東方向の遠方の掲示板群も氏名・政党名は判読できませんでした。ポスター3枚",
     "batch": 405,
     "heading_deg": 270,
     "photo_date": "2025-06",
-    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=h72zsITOYpl5i_dSM_R78g&heading=270"
+    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=h7XznTRH35XI6ddt2Vb9Hg&heading=270"
    }
   },
   {
@@ -38197,18 +38197,18 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.575385,
-     35.766538
+     139.574591,
+     35.755815
     ]
    },
    "properties": {
-    "spot_id": 29139,
-    "pano_id": "h-JOn_O_SulQkmFGzZm-qg",
+    "spot_id": 29138,
+    "pano_id": "h1484wzRbKCd7M0-pb_r5w",
     "finding": "発見。90度方向（駐車場側）に緑色の掲示板がありました。拡大して読めた見出しは「自民党掲示板　責任者　ふじい　たかし」です。掲示板内の貼り紙（右下のQRコード付きの白い紙など）の細かい文字は判読不可でした。0/180/270度方向に、ほかにポスター・看板・広報板は見えませんでした。掲示板1枚",
     "batch": 405,
     "heading_deg": 90,
     "photo_date": "2025-06",
-    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=h-JOn_O_SulQkmFGzZm-qg&heading=90"
+    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=h1484wzRbKCd7M0-pb_r5w&heading=90"
    }
   },
   {
@@ -40743,82 +40743,6 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.587812,
-     35.738955
-    ]
-   },
-   "properties": {
-    "spot_id": 30673,
-    "pano_id": "Z-_xLN5xrUWXxPnyivQAvw",
-    "finding": "発見。練馬区公設掲示板（「180113」と読める）。裏面側に緑色の看板、下部に「公明党」と読めた（氏名・上部文言は判読不可）。同じ面に赤いポスター「選挙で変える。」（人物の顔あり、氏名・政党名は判読不可）。隣にも人物の顔のあるポスター1枚（氏名・政党名は判読不可）。掲示板正面側の掲示物数枚も判読不可。ポスター3点",
-    "batch": 427,
-    "heading_deg": null,
-    "photo_date": "2025-06",
-    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Z-_xLN5xrUWXxPnyivQAvw"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     139.574677,
-     35.734075
-    ]
-   },
-   "properties": {
-    "spot_id": 30722,
-    "pano_id": "YlbiVQQa_vDvcY33NLdnCw",
-    "finding": "発見。0度方向に顔写真入りの黄色地の立て看板1件。「やない」まで読めたが、続く1文字は草に隠れて判読不可（断定しない）。政党名は見えず。工事現場の緑枠工事看板1件も文字判読不可。ポスター1点",
-    "batch": 427,
-    "heading_deg": 0,
-    "photo_date": "2025-06",
-    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=YlbiVQQa_vDvcY33NLdnCw&heading=0"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     139.575404,
-     35.749298
-    ]
-   },
-   "properties": {
-    "spot_id": 30733,
-    "pano_id": "YhoVYaa_fAsJdRKc9GzMGQ",
-    "finding": "発見。90度方向、保谷新道沿いのフェンスの掲示板に「山加 朱美」と読めた。政党名は見えず、掲示板の下部は白紙。隣の掲示板の小さい掲示物2点はズームしても判読不可。ポスター1点",
-    "batch": 427,
-    "heading_deg": 90,
-    "photo_date": "2025-06",
-    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=YhoVYaa_fAsJdRKc9GzMGQ&heading=90"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     139.608475,
-     35.753773
-    ]
-   },
-   "properties": {
-    "spot_id": 30744,
-    "pano_id": "Yf5leNMcn4Ngu5mf5Trfow",
-    "finding": "発見。青い建物1階の白タイル壁に縦型・オレンジ色の人物ポスター1枚、「石黒たつる」と読めた。政党名はポスター上で確認できず判読不可。ポスター1点",
-    "batch": 427,
-    "heading_deg": null,
-    "photo_date": "2025-06",
-    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Yf5leNMcn4Ngu5mf5Trfow"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
      139.583938,
      35.735534
     ]
@@ -42092,18 +42016,18 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.58391,
-     35.741961
+     139.570914,
+     35.73668
     ]
    },
    "properties": {
-    "spot_id": 31545,
-    "pano_id": "TyQNs1hwA-1aI8hsMcSsyg",
+    "spot_id": 31544,
+    "pano_id": "TzZJGG_d5R9d4zu-7FnkNA",
     "finding": "発見。180度方向の塀・フェンス沿い、計6枚。①2人ポスター1枚：玉木（名は判読不可）／石黒たつお、国民民主党、「手取りを増やす」。②オレンジ色の単独ポスター1枚：石黒たつお。③判読不可4枚：低塀の白ポスター1枚、遠方の塀の小ポスター3枚（青・白・顔写真付き各1枚、文字判読不可）。90度方向のSOMPOケア施設のA型看板1枚は商業看板で、上記6枚には含めていない。ポスター6点",
     "batch": 439,
     "heading_deg": 180,
     "photo_date": "2025-06",
-    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=TyQNs1hwA-1aI8hsMcSsyg&heading=180"
+    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=TzZJGG_d5R9d4zu-7FnkNA&heading=180"
    }
   },
   {
@@ -42111,18 +42035,18 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.56877,
-     35.758587
+     139.572191,
+     35.75629
     ]
    },
    "properties": {
-    "spot_id": 31548,
-    "pano_id": "TxgpIpw4PGxEl__x00Y-AQ",
+    "spot_id": 31547,
+    "pano_id": "TxrRDESMWIkKvXacQ2-6UA",
     "finding": "発見。0度・270度方向のフェンス沿い、立憲民主党のポスター群7枚。①2人ポスター（やまぎし／おがわ、ひらがな表記、立憲民主党）上段1枚、②同デザインの小さい2人ポスター下段1枚、③青い複数人ポスター1枚（立憲民主党）、④白い単独ポスター1枚：山岸（名は判読不可、立憲民主党）、⑤遠方の同デザイン2人ポスター1枚、⑥⑦さらに遠方の同デザイン小ポスター2枚。⑥⑦は距離のため氏名の個別判読は不可だが、デザインは①②と同",
     "batch": 439,
     "heading_deg": 0,
     "photo_date": "2025-06",
-    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=TxgpIpw4PGxEl__x00Y-AQ&heading=0"
+    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=TxrRDESMWIkKvXacQ2-6UA&heading=0"
    }
   },
   {
@@ -42130,18 +42054,18 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.571331,
-     35.742152
+     139.573371,
+     35.723557
     ]
    },
    "properties": {
-    "spot_id": 31551,
-    "pano_id": "TwyvA75G7OqpGLse6WX1JQ",
+    "spot_id": 31550,
+    "pano_id": "TxGQAiggK69EwJTldqGViw",
     "finding": "発見。180度方向、塀に緑のポスター1枚。読めた内容：「物価高騰対策に全力」「1人1万円分のポイント付与」「家賃相場の6割」「ガソリン10円」「電気・ガス代」「公明党」。政党名：公明党。氏名：下部に「…よしみ」と読める部分があるが、姓の部分は判読不可のため、氏名全体は判読不可とする。0度方向、住宅前の商業用立て看板1枚（「ワンショップで全てが揃う！」らしき文言とオレンジ色の丸印）は商業看板のため点数外で注記。ポス",
     "batch": 439,
     "heading_deg": 180,
     "photo_date": "2025-06",
-    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=TwyvA75G7OqpGLse6WX1JQ&heading=180"
+    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=TxGQAiggK69EwJTldqGViw&heading=180"
    }
   },
   {
@@ -42149,18 +42073,18 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.566784,
-     35.723836
+     139.577247,
+     35.748962
     ]
    },
    "properties": {
-    "spot_id": 31553,
-    "pano_id": "TvLV1w0AG9kG6u6lg3r_ow",
+    "spot_id": 31552,
+    "pano_id": "TvNVG2xOaZ8pZfRGkqqxSw",
     "finding": "発見。0度方向、ブロック塀にピンクのポスター1枚。読めた内容：「0円」「子育て」「公明党」、上部に「小林けんじ」。政党名：公明党、氏名：小林けんじ。同じ方向、右側の住宅の窓際に小さい掲示1枚。ズームしたが文字は判読不可で、氏名・政党名は確認できず。90度方向、遠方にオレンジ色の小さい掲示1枚。ズームしたが判読不可で、氏名・政党名は確認できず。判読不可の2枚は発見の内数とする（バッチ437の計上ルールに同じ）。ポス",
     "batch": 439,
     "heading_deg": 0,
     "photo_date": "2025-06",
-    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=TvLV1w0AG9kG6u6lg3r_ow&heading=0"
+    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=TvNVG2xOaZ8pZfRGkqqxSw&heading=0"
    }
   },
   {
@@ -42168,18 +42092,18 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.58653,
-     35.750745
+     139.573375,
+     35.749326
     ]
    },
    "properties": {
-    "spot_id": 31556,
-    "pano_id": "TuSJfEuITTTpSUnZH934Eg",
+    "spot_id": 31555,
+    "pano_id": "TuyBGMCrd8sDf_AEa1Z7yg",
     "finding": "発見。180度方向の奥、フェンス際の掲示物群4枚。①縦看板「ふじい たかし」1枚（氏名として読めたもの）、②男女2人の顔写真のポスター1枚（氏名・政党名は判読不可）、③赤いポスター1枚（「成果で応える」と読める文字が見えたが、氏名・政党名は判読不可）、④左端に一部のみ見える白い掲示物1枚（判読不可）。ズームしても②〜④の氏名・政党名は判読できず。政党名が読めたものはなし。ポスター4点",
     "batch": 439,
     "heading_deg": 180,
     "photo_date": "2025-06",
-    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=TuSJfEuITTTpSUnZH934Eg&heading=180"
+    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=TuyBGMCrd8sDf_AEa1Z7yg&heading=180"
    }
   },
   {
@@ -42187,18 +42111,37 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.576129,
-     35.72956
+     139.575653,
+     35.731406
     ]
    },
    "properties": {
-    "spot_id": 31563,
-    "pano_id": "TtiWQWRcVHo0Y4Gck9eskQ",
+    "spot_id": 31562,
+    "pano_id": "TtlfGMPZJXkJ2tYtAFTuQg",
     "finding": "発見。180度方向に「東京都議会議員選挙 ポスター掲示場」の掲示板があり、投票日「6月22日(日)」の表示も見えた。ズームして数えたポスターは計14枚（上段7枚、中段6枚、下段1枚）。読めた氏名（読めたとおり。政党名は「れいわ」以外は判読不可）：しばさき幹男、山口花、小林けんじ、藤井とものり。姓のみ読めたもの（名は判読不可）：うえま、なべおか、ふるやま、やまか、村松、とや。たぐち（「れいわ」の表示あり。名の末尾は",
     "batch": 439,
     "heading_deg": 180,
     "photo_date": "2025-06",
-    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=TtiWQWRcVHo0Y4Gck9eskQ&heading=180"
+    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=TtlfGMPZJXkJ2tYtAFTuQg&heading=180"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.583538,
+     35.736497
+    ]
+   },
+   "properties": {
+    "spot_id": 31583,
+    "pano_id": "TmqeyO3gEcyfEt8HNqqiLw",
+    "finding": "発見。塀に貼られた緑色のポスター1枚を最大までズームして判読。政党名「公明党」。「1人1万円分のポイント付与」「家賃相場の6割で入居できる『アフォーダブル住宅』を提供」「5月から ガソリン10円引き下げ」「7月から 電気・ガス代の補助がスタート」「訴えるだけじゃ変わらない。公明党は実現する。」と読めた。ポスター上に個人の氏名は見えず（上端の一部は画面外で判読不可）。同パノラマの電柱の「資源・ごみ集積所」のごみ出し",
+    "batch": 439,
+    "heading_deg": null,
+    "photo_date": "2025-06",
+    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=TmqeyO3gEcyfEt8HNqqiLw"
    }
   },
   {
@@ -42213,30 +42156,11 @@
    "properties": {
     "spot_id": 31584,
     "pano_id": "TmegTGd9ed3oFw9RY7xufw",
-    "finding": "発見。塀に貼られた緑色のポスター1枚を最大までズームして判読。政党名「公明党」。「1人1万円分のポイント付与」「家賃相場の6割で入居できる『アフォーダブル住宅』を提供」「5月から ガソリン10円引き下げ」「7月から 電気・ガス代の補助がスタート」「訴えるだけじゃ変わらない。公明党は実現する。」と読めた。ポスター上に個人の氏名は見えず（上端の一部は画面外で判読不可）。同パノラマの電柱の「資源・ごみ集積所」のごみ出し",
-    "batch": 439,
-    "heading_deg": null,
-    "photo_date": "2025-06",
-    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=TmegTGd9ed3oFw9RY7xufw"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     139.570068,
-     35.726343
-    ]
-   },
-   "properties": {
-    "spot_id": 31585,
-    "pano_id": "TmCgsFuJ-2CXAEssdIWuyQ",
     "finding": "発見。180度方向、集合住宅前のフェンスにポスター3枚。①黄色ポスター：女性の顔写真、「ホンモノの改革」「日本共産党」。氏名は表示が確認できず判読不可（上部は葉に隠れている）。②白色ポスター：国会議事堂の写真、「日本共産党」、縦書きで「消費税を5%へ」「あなたの暮らし守りぬく」。氏名の表示はなく判読不可。③赤色ポスター：男性4人の写真、「消費税 5% インボイス廃止」「財源はある」「日本共産党」。氏名は判読不可。",
     "batch": 439,
     "heading_deg": 180,
     "photo_date": "2025-06",
-    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=TmCgsFuJ-2CXAEssdIWuyQ&heading=180"
+    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=TmegTGd9ed3oFw9RY7xufw&heading=180"
    }
   },
   {
@@ -42244,18 +42168,18 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.590098,
-     35.736976
+     139.577477,
+     35.727979
     ]
    },
    "properties": {
-    "spot_id": 31598,
-    "pano_id": "TgOKAZZ-RrQ0AluE3XshtQ",
+    "spot_id": 31597,
+    "pano_id": "TgSSAeB9hLnSTCuNMKeSeg",
     "finding": "発見。政治ポスター3枚。上段1枚：氏名「すがわら一秀」と読める。政党名は判読不可。下段左1枚：氏名「すがわら一秀」と読める。政党名は判読不可。下段右1枚：スローガン「成果で応える。」と読める。人物の氏名は判読不可。下部に「自民党」と読める。別途、0度方向の店舗柱に「石神井消防団員募集」のポスター1枚を確認したが政治ポスターではない。90度方向の電柱の看板は店舗・不動産広告らしきもので、文字は判読不可だった。ポスタ",
     "batch": 439,
     "heading_deg": 0,
     "photo_date": "2025-06",
-    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=TgOKAZZ-RrQ0AluE3XshtQ&heading=0"
+    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=TgSSAeB9hLnSTCuNMKeSeg&heading=0"
    }
   },
   {
@@ -42263,18 +42187,18 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.574065,
-     35.719352
+     139.581609,
+     35.741482
     ]
    },
    "properties": {
-    "spot_id": 31602,
-    "pano_id": "Teo96hY2xO1pvuxaVygM-Q",
+    "spot_id": 31601,
+    "pano_id": "TetfjE3mpC9p6le3ygDsGA",
     "finding": "発見。緑色の背景に女性の顔写真のポスター1枚（180度方向と270度方向で同じ1枚を確認）。下部に政党名「都民ファーストの会」と読める。氏名および縦書きのスローガン部分はズームしても判読不可。90度方向のフェンスの白い看板は不動産広告らしきもので、政治ポスターではなかった。ポスター1点",
     "batch": 439,
     "heading_deg": 180,
     "photo_date": "2025-06",
-    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Teo96hY2xO1pvuxaVygM-Q&heading=180"
+    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=TetfjE3mpC9p6le3ygDsGA&heading=180"
    }
   },
   {
@@ -42529,18 +42453,18 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.56958,
-     35.745158
+     139.569722,
+     35.737433
     ]
    },
    "properties": {
-    "spot_id": 31758,
-    "pano_id": "Sl1SLKFvTGHoap-6Cnc1-g",
+    "spot_id": 31757,
+    "pano_id": "SlYnGksCC_vM27amhH_-vg",
     "finding": "発見。約40度方向のフェンスに5枚並んでいた。公明党3枚：緑色1枚「物価高対策に全力／1人1万円分のポイント付与／家賃相場の6割で入居できる『アフォーダブル住宅』を提供／5月から ガソリン10円引き下げ／7月から 電気・ガス代の補助がスタート」、ピンク色「0円子育て／子育て・教育にかかる費用の無償化を目指します／公明党」大1枚・小1枚。いずれも候補者名の印刷は読み取れず、下部の細字も判読不可。都民ファーストの会2",
     "batch": 442,
     "heading_deg": 40,
     "photo_date": "2025-06",
-    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Sl1SLKFvTGHoap-6Cnc1-g&heading=40"
+    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=SlYnGksCC_vM27amhH_-vg&heading=40"
    }
   },
   {
@@ -42548,18 +42472,18 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.577143,
-     35.728357
+     139.577679,
+     35.760081
     ]
    },
    "properties": {
-    "spot_id": 31760,
-    "pano_id": "SkrdwVNlhO62TszRvvmiIQ",
+    "spot_id": 31759,
+    "pano_id": "SkwyVSY0a9DYnq8Zdbqq2g",
     "finding": "発見。自民党掲示板（責任者 ふじい たかし）に同一ポスター2枚：しばさき幹男・加藤勝信（「伝統・文化を守り、刷新を!!」「自民党 大泉高校同期の演説会」）。横断歩道の先のフェンスに4枚：佐藤まさひさ・小川けいこ（上部に「自民党」と読める文字あり。「新しい風を、東京に！」）、しばさき幹男・加藤勝信（自民党広報板）、山加朱美（「都議会」）、すがわら一秀（「命をまもる政治」）。黄色い家のフェンスに すがわら一秀 広報板",
     "batch": 442,
     "heading_deg": null,
     "photo_date": "2025-06",
-    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=SkrdwVNlhO62TszRvvmiIQ"
+    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=SkwyVSY0a9DYnq8Zdbqq2g"
    }
   },
   {
@@ -42567,18 +42491,18 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.590135,
-     35.749389
+     139.568454,
+     35.758526
     ]
    },
    "properties": {
-    "spot_id": 31765,
-    "pano_id": "Sjl_T1sNXjvcGGtZpk8Frg",
+    "spot_id": 31764,
+    "pano_id": "SkCDt-xmbqVNASPkUBbPOA",
     "finding": "発見。駐車場フェンスの広報板に計4枚。緑色2枚：都民ファーストの会／「都民ファーストの都政を！」／右上に「村松一希」と読めた。顔写真の女性の署名らしき文字は判読不可のため氏名は断定しない。青色1枚：藤井とものり／立憲民主党／下部に山岸一生。青・ピンク1枚：やまぎし一生（衆議院）／ふるやま葉子（東京都議会議員）／立憲民主党／下部に山岸一生。別に、270度方向のフェンス奥にポスターらしきもの2枚が見えたが、遠方のため",
     "batch": 442,
     "heading_deg": 270,
     "photo_date": "2025-06",
-    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Sjl_T1sNXjvcGGtZpk8Frg&heading=270"
+    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=SkCDt-xmbqVNASPkUBbPOA&heading=270"
    }
   },
   {
@@ -42586,18 +42510,18 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.582477,
-     35.755046
+     139.570663,
+     35.742825
     ]
    },
    "properties": {
-    "spot_id": 31773,
-    "pano_id": "Sh0PyhRkw23YlJ66d9bLYw",
+    "spot_id": 31772,
+    "pano_id": "ShbtlyaM6qZrFH16NNR8Fg",
     "finding": "発見。270度方向・フェンス沿いにポスター計2枚。大ポスター1枚：青い帯に「国民民主党広報板」、右上に「石黒たつお」、縦書きの大文字「石黒」と男性の顔写真。政党名は国民民主党、氏名は石黒たつおと読めた（最大ズームで確認）。小ポスター1枚：縦書きで「たつお」と読める文字とスーツ姿の男性の顔。上部の文字は判読不可のため、姓・政党名は断定しない。その隣に「練馬区公設掲示板」（番号180310）1基。中には白い掲示、モナ",
     "batch": 442,
     "heading_deg": 270,
     "photo_date": "2025-06",
-    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Sh0PyhRkw23YlJ66d9bLYw&heading=270"
+    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=ShbtlyaM6qZrFH16NNR8Fg&heading=270"
    }
   },
   {
@@ -42605,18 +42529,18 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.585517,
-     35.744511
+     139.594331,
+     35.743621
     ]
    },
    "properties": {
-    "spot_id": 31807,
-    "pano_id": "STnOg05H4g9ZJujfqwySsQ",
+    "spot_id": 31806,
+    "pano_id": "SUT3Z4V7IaTaaHtAF2iXfg",
     "finding": "発見。ブロック塀の掲示板に計12枚。やまぎし一生・おくむらまさよし（立憲民主党）×2枚（同一デザイン、掲示板の両端に各1枚）、公明党「平均年収200万円アップ」1枚、公明党「子育て0円」1枚（氏名なし）、都民ファーストの会×3枚（女性の写真、氏名は判読不可）、日本共産党1枚（氏名は判読不可）、しばざき幹男×2枚（同一デザイン）、池尻成二1枚、白地のポスター1枚（文字は判読不可）。ほかに292度方向の遠方にピンク色",
     "batch": 442,
     "heading_deg": 292,
     "photo_date": "2025-06",
-    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=STnOg05H4g9ZJujfqwySsQ&heading=292"
+    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=SUT3Z4V7IaTaaHtAF2iXfg&heading=292"
    }
   },
   {
@@ -43460,18 +43384,18 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.585477,
-     35.733336
+     139.57194,
+     35.737544
     ]
    },
    "properties": {
-    "spot_id": 32329,
-    "pano_id": "PN_T_hFM3dQRPr6ZcpkkLg",
+    "spot_id": 32328,
+    "pano_id": "PO4fbZwdjm8BdvCm0oVaNw",
     "finding": "発見。ポスター1点。270度方向（西側、255度でも確認）、車庫シャッター横の壁の緑色のポスター1枚。ズームで下部に「公明党」と読めた。上部は「1人1万円」「ガソリン」「電気・ガス代」などと部分的に読めたが、細部・氏名は判読不可（氏名の記載なし）。その左隣の白い縦長の掲示1枚は文字判読不可。ポスター1点",
     "batch": 450,
     "heading_deg": 270,
     "photo_date": "2025-06",
-    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=PN_T_hFM3dQRPr6ZcpkkLg&heading=270"
+    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=PO4fbZwdjm8BdvCm0oVaNw&heading=270"
    }
   },
   {
@@ -43479,18 +43403,18 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.573554,
-     35.754113
+     139.5874,
+     35.748754
     ]
    },
    "properties": {
-    "spot_id": 32334,
-    "pano_id": "PM0S1fPtmSsTbs8WRgfiRA",
+    "spot_id": 32333,
+    "pano_id": "PM7yxz_14PUM40pJyX4fIw",
     "finding": "発見。ポスター20点。0度・45度・60度・90度方向、駐車場の塀沿いに政治ポスターが多数並んでいる。塀沿い全体では少なくとも20枚程度が見え、前景の6〜8枚をズームして判読を試みた。読めたもの：①「すがわら一秀」（複数枚、スーツ姿の男性の顔写真付き）、②「山岸一生」（眼鏡の男性、「立憲民主党」と読めたものあり。「やまぎし」とひらがなで読めるポスターもあり、山岸一生のひらがな表記とみられる）、③「おくむら」（青地",
     "batch": 450,
     "heading_deg": 0,
     "photo_date": "2025-06",
-    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=PM0S1fPtmSsTbs8WRgfiRA&heading=0"
+    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=PM7yxz_14PUM40pJyX4fIw&heading=0"
    }
   },
   {
@@ -43498,18 +43422,18 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.607543,
-     35.754463
+     139.570808,
+     35.742234
     ]
    },
    "properties": {
-    "spot_id": 32338,
-    "pano_id": "PKBhqH3eblJ91z7_XAjVZQ",
+    "spot_id": 32337,
+    "pano_id": "PLOieTMdzPziIyNiBwzu8w",
     "finding": "発見。ポスター5点。270度方向（交差点の向かい側、ビニールハウス／フェンス沿い）にポスター5枚が並んでいた。0度方向の左端にも同群が遠方に見えた。左から1枚目：大文字の縦書きで「すがわら一秀」、上部に「小川 けいこ」、左側に「命をまもる政治」と読めた。男性の顔写真付き。2枚目：「山加朱美」、「www.jimin.jp」、「自民党」と読めた。顔写真なしの自民党の広報板様式。3枚目：1枚目と同デザインの「すがわら一",
     "batch": 450,
     "heading_deg": 270,
     "photo_date": "2025-06",
-    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=PKBhqH3eblJ91z7_XAjVZQ&heading=270"
+    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=PLOieTMdzPziIyNiBwzu8w&heading=270"
    }
   },
   {
@@ -43517,18 +43441,37 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.58356,
-     35.72302
+     139.577714,
+     35.759929
     ]
    },
    "properties": {
-    "spot_id": 32343,
-    "pano_id": "PG9ISBmn0GHto1j8ioSQqw",
+    "spot_id": 32342,
+    "pano_id": "PHLu_GL704yGxeSTvW59fg",
     "finding": "発見。ポスター6点。畑（生産緑地）のフェンス沿いに政治ポスターが多数貼られていた。角地のフェンスのため0度方向と90度方向で同じポスターが重なって見えている可能性があり、方向ごとの枚数を単純に合計することはできない。0度方向（約27度でズーム確認）：フェンスにポスター4枚＋掲示板1基。内訳は①3人写りのポスター1枚（氏名・政党名とも判読不可）、②女性単独のポスター1枚（縦書きの赤文字あり。90度方向からは「やまか",
     "batch": 450,
     "heading_deg": 0,
     "photo_date": "2025-06",
-    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=PG9ISBmn0GHto1j8ioSQqw&heading=0"
+    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=PHLu_GL704yGxeSTvW59fg&heading=0"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.586481,
+     35.751017
+    ]
+   },
+   "properties": {
+    "spot_id": 32367,
+    "pano_id": "P6-pPgoHC5S8tg-DipFVJA",
+    "finding": "発見。ポスター6点。都道24号。0度方向（北東約30度）の選挙掲示板1基。ポスターは計6枚（正面4枚＋側面2枚、自民党の同デザインが複数枚に見える）。読めた文字は政党名のみ。「自民党」「立憲民主党」「都民ファーストの会」。氏名は判読不可。ただし立憲民主党の1枚に「おくむら」と読める文字があるが、フルネームとしては判読不可。都民ファーストの会の1枚は女性の顔写真。ポスター6点",
+    "batch": 450,
+    "heading_deg": 0,
+    "photo_date": "2025-06",
+    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=P6-pPgoHC5S8tg-DipFVJA&heading=0"
    }
   },
   {
@@ -43543,11 +43486,11 @@
    "properties": {
     "spot_id": 32368,
     "pano_id": "P5pQkWVZzbuaSyAp2zK9nw",
-    "finding": "発見。ポスター6点。都道24号。0度方向（北東約30度）の選挙掲示板1基。ポスターは計6枚（正面4枚＋側面2枚、自民党の同デザインが複数枚に見える）。読めた文字は政党名のみ。「自民党」「立憲民主党」「都民ファーストの会」。氏名は判読不可。ただし立憲民主党の1枚に「おくむら」と読める文字があるが、フルネームとしては判読不可。都民ファーストの会の1枚は女性の顔写真。ポスター6点",
+    "finding": "発見。ポスター18点。180度方向（南南西約205〜220度）の選挙掲示板1基。掲示板の左約3分の2は空白で、右端部分にポスターが集中している。約18枚（3段×約8列、下段には番号21・20・19・18・17の空枠あり）と見えるが、遠方のため正確な枚数は確定できない。ズームと拡大確認を試みたが、顔写真のみ確認でき、氏名・政党名はすべて判読不可。点数は報告の約18枚を18点とした。ポスター18点",
     "batch": 450,
-    "heading_deg": 0,
+    "heading_deg": 180,
     "photo_date": "2025-06",
-    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=P5pQkWVZzbuaSyAp2zK9nw&heading=0"
+    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=P5pQkWVZzbuaSyAp2zK9nw&heading=180"
    }
   },
   {
@@ -43562,7 +43505,7 @@
    "properties": {
     "spot_id": 32369,
     "pano_id": "P4vW8biHHJOim4ngspfabw",
-    "finding": "発見。ポスター18点。180度方向（南南西約205〜220度）の選挙掲示板1基。掲示板の左約3分の2は空白で、右端部分にポスターが集中している。約18枚（3段×約8列、下段には番号21・20・19・18・17の空枠あり）と見えるが、遠方のため正確な枚数は確定できない。ズームと拡大確認を試みたが、顔写真のみ確認でき、氏名・政党名はすべて判読不可。点数は報告の約18枚を18点とした。ポスター18点",
+    "finding": "発見。ポスター1点。180度方向（南南西約200度）、Aflac・クリーニング店前の自動販売機・看板側面に政治ポスター1枚。緑地に女性の顔写真、右側の縦書き「都民ファーストの／都政を！」、下部「都民ファーストの会」（一部は手前の壁で隠れている）。氏名は判読不可（下部が壁で隠れ、赤字の一部も読めない）。ポスター1点",
     "batch": 450,
     "heading_deg": 180,
     "photo_date": "2025-06",
@@ -43574,37 +43517,18 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.583187,
-     35.739385
+     139.572795,
+     35.7282
     ]
    },
    "properties": {
-    "spot_id": 32370,
-    "pano_id": "P4TQ_oIcyCXrUrjpyCPspg",
-    "finding": "発見。ポスター1点。180度方向（南南西約200度）、Aflac・クリーニング店前の自動販売機・看板側面に政治ポスター1枚。緑地に女性の顔写真、右側の縦書き「都民ファーストの／都政を！」、下部「都民ファーストの会」（一部は手前の壁で隠れている）。氏名は判読不可（下部が壁で隠れ、赤字の一部も読めない）。ポスター1点",
-    "batch": 450,
-    "heading_deg": 180,
-    "photo_date": "2025-06",
-    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=P4TQ_oIcyCXrUrjpyCPspg&heading=180"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     139.568056,
-     35.724105
-    ]
-   },
-   "properties": {
-    "spot_id": 32373,
-    "pano_id": "P3bEeUzLncnqrY1VmTT-jg",
+    "spot_id": 32372,
+    "pano_id": "P3er9L5i8rhWDcq5E1vDUg",
     "finding": "発見。ポスター3点。180度方向、道路奥の白い建物の壁面に日本共産党のポスターが並んで3枚（白地部分の継ぎ目が一部不明確なため、枚数は見た目による判断）。(1)左：青地に大きく「日本共産党」、青いジャケットの若い男性の顔写真。上部・下部の小さい文字は判読不可。(2)中：白地、左端に赤い縦帯。上部に「吉良」（下の小字は判読不可、女性の顔）、下部に「田村」（下の小字は判読不可、女性の顔）、中央に「日本共産党」と国会議",
     "batch": 450,
     "heading_deg": 180,
     "photo_date": "2025-06",
-    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=P3bEeUzLncnqrY1VmTT-jg&heading=180"
+    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=P3er9L5i8rhWDcq5E1vDUg&heading=180"
    }
   },
   {
@@ -43612,18 +43536,18 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.583177,
-     35.727683
+     139.583944,
+     35.74686
     ]
    },
    "properties": {
-    "spot_id": 32384,
-    "pano_id": "Oy4wPQ-rOYBlET47CjSc3A",
+    "spot_id": 32383,
+    "pano_id": "OyLLfi0M8nKAtSG4r8Peaw",
     "finding": "発見。ポスター18点。90度方向（道路東側）の白い選挙ポスター掲示板1基。枠の番号は16〜21が見えた。掲示板の左側の大部分は空き枠で、右側にポスターが貼られていた。視認できたポスターは計18枚（顔写真付き15枚、文字のみ3枚。画面下部で切れており、さらに下の段がある可能性あり）。上段（左→右）：①「おじま」（女性）、②「しばさき」（男性・眼鏡）、③「うえま」（女性、末尾は判読不可）、④「なべおか」（男性）、⑤「",
     "batch": 450,
     "heading_deg": 90,
     "photo_date": "2025-06",
-    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Oy4wPQ-rOYBlET47CjSc3A&heading=90"
+    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=OyLLfi0M8nKAtSG4r8Peaw&heading=90"
    }
   },
   {
@@ -43631,18 +43555,18 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.570993,
-     35.737052
+     139.583005,
+     35.74297
     ]
    },
    "properties": {
-    "spot_id": 32396,
-    "pano_id": "Ot3rpiUYprxTSHCNMROVdg",
+    "spot_id": 32395,
+    "pano_id": "OtChhfw6j0aJyJxddoLcbw",
     "finding": "発見。ポスター3点。90度〜130度方向：道路向かい側の駐車場フェンスに、同一デザインのポスター2枚。男性の顔写真と、赤地に白字の縦書き「すがわら一秀」と読めた。政党名はポスター上で判読不可。左端の小さい縦書きも判読不可。付近に「月極有料駐車場」の青い看板と、のぼり旗が複数あったが、のぼり旗の文字は判読不可。180度方向：手前右側（南側）のフェンスに、上記と同一デザインのポスター1枚を追加確認。顔と「すがわら一秀",
     "batch": 450,
     "heading_deg": 90,
     "photo_date": "2025-06",
-    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Ot3rpiUYprxTSHCNMROVdg&heading=90"
+    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=OtChhfw6j0aJyJxddoLcbw&heading=90"
    }
   },
   {
@@ -43757,120 +43681,6 @@
     "heading_deg": 180,
     "photo_date": "2025-06",
     "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=OSIJ4LRScIf16RyQotrMeA&heading=180"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     139.578102,
-     35.736491
-    ]
-   },
-   "properties": {
-    "spot_id": 32503,
-    "pano_id": "O8qG7_27qNOvfnB3Y-Oa7Q",
-    "finding": "発見。ポスター2点。富士街道沿い。90度・180度方向のフェンスに、同一の2点を確認した（方向を変えて見えた同一物であり、重複計上していない）。1点目：赤色のポスター。氏名「すがわら一秀」、文言「命をまもる政治。」、男性の顔写真あり。2点目：白・青色の掲示板。「新時代政経フォーラム」「掲示板」「すがわら一秀」と読めた。政党名は判読できなかった。左ポスター端の縦書き小文字に「衆議院議員(6期)」らしき文字が見えたが",
-    "batch": 452,
-    "heading_deg": 90,
-    "photo_date": "2025-06",
-    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=O8qG7_27qNOvfnB3Y-Oa7Q&heading=90"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     139.573103,
-     35.74373
-    ]
-   },
-   "properties": {
-    "spot_id": 32512,
-    "pano_id": "O42nZK6iTzlm4X-N0AjlPQ",
-    "finding": "発見。ポスター3点。学校（南大泉図書館・南大泉青少年館方面）前の交差点角のフェンス際に立つポスター2点と、向かいの店舗窓内の同デザインのポスター1点を確認した。(1)すがわら一秀：1点。「すがわら一秀 広報板」「命をまもる政治」と読めた。政党名は判読できなかった（黄色い丸シール等の小文字は読めず）。(2)かしま まさお：2点（立て看板1点＋店舗窓内1点）。左上に「自民党」、大きく「かしま まさお」、下部に「まっす",
-    "batch": 452,
-    "heading_deg": null,
-    "photo_date": "2025-06",
-    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=O42nZK6iTzlm4X-N0AjlPQ"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     139.570825,
-     35.756049
-    ]
-   },
-   "properties": {
-    "spot_id": 32515,
-    "pano_id": "O3XulQyrxDMi5aV_oMmC2w",
-    "finding": "発見。ポスター3点。近景の掲示板にポスター3点。判読できたのは「とや美津子」1点、「吉良よし子」（「SAVE OUR FUTURE」「日本共産党」と併記）1点。残る1点は「ホンモノの改革」「日本共産党」と読めたが、人物の氏名は柱に隠れるなどして読めなかった。別に、0度方向の遠方にも人物写真付きポスター2点が見えたが、距離と解像度のため氏名・政党名は判読不可。90度方向には町会掲示板らしきものが1基あり、多数の掲示",
-    "batch": 452,
-    "heading_deg": 0,
-    "photo_date": "2025-06",
-    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=O3XulQyrxDMi5aV_oMmC2w&heading=0"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     139.570772,
-     35.755481
-    ]
-   },
-   "properties": {
-    "spot_id": 32518,
-    "pano_id": "O2S7bieDguhOdpEE_eVIYw",
-    "finding": "発見。ポスター10点。交差点のフェンス沿いにポスター計10点。内訳は「すがわら一秀」3点、「小林けんじ」（公明党）2点、「柴田さちこ」1点、公明党の政策ポスター（「4万5000円 軽減」など）2点、左端で一部しか見えないものと柱に隠れたものの氏名不明2点。判読できた氏名・政党名は読めたとおりに記載し、判読できない2点は断定していない。他の方向に新たなポスターはなかった。ポスター10点",
-    "batch": 452,
-    "heading_deg": null,
-    "photo_date": "2025-06",
-    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=O2S7bieDguhOdpEE_eVIYw"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     139.589306,
-     35.742558
-    ]
-   },
-   "properties": {
-    "spot_id": 32533,
-    "pano_id": "NyX-yJNnTICEopBtNHuA0g",
-    "finding": "発見。ポスター2点、氏名なし。住宅の塀（約250〜270度方向）に並んで掲示。緑のポスターは「1人1万円」「家賃相場の6割」「ガソリン10円」「電気・ガス代」と読め、下部に「公明党」と読めた。青のポスターは「平均年収 200万円アップ」と読め、下部に小さく政党名らしき文字があるが判読できず断定しない。両ポスターとも人物写真・氏名は見られなかった。そのほか判読不可として、遠方の黄色い注意看板1点と灰色の案内板1点（",
-    "batch": 452,
-    "heading_deg": 270,
-    "photo_date": "2025-06",
-    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=NyX-yJNnTICEopBtNHuA0g&heading=270"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     139.569544,
-     35.743845
-    ]
-   },
-   "properties": {
-    "spot_id": 32542,
-    "pano_id": "Nv8bzPZvdENRzMMlVujHLQ",
-    "finding": "発見。ポスター2点。計7枚（重複を除く）。発見2枚：(1)90度方向の門扉に日本共産党ポスター1枚。「消費税減税 ただちに5%へ」「日本共産党」と読めた。氏名の記載は見えない。(2)180度方向の玄関横に「すがわら一秀」ポスター1枚。縦書き「すがわら一秀」（ふりがな「いっしゅう」）、「信念を貫く政治」と読めた。政党名は見えない。判読不可5枚：90度方向の遠方フェンスに並ぶポスター5枚。左端1枚は歩行者に隠れて判読",
-    "batch": 452,
-    "heading_deg": 90,
-    "photo_date": "2025-06",
-    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Nv8bzPZvdENRzMMlVujHLQ&heading=90"
    }
   },
   {
@@ -47203,18 +47013,18 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.573311,
-     35.741159
+     139.577495,
+     35.761552
     ]
    },
    "properties": {
-    "spot_id": 34446,
-    "pano_id": "CEiClaSHL91f8i86A7QLQQ",
+    "spot_id": 34445,
+    "pano_id": "CFInlrJ1R6nmOALSGMcdeA",
     "finding": "発見。交差点先のポスターが並ぶ掲示場所。読めたものは、縦書きの「ふじいたかし」、赤い縦書きの「すがわら一秀」、青いポスターの「自民党」「藤井」（藤井の下の名前は判読不可）。ほかのポスターは複数枚あるが、氏名・政党名は判読不可。同じ場所の上部には「Astep 学習塾」「（株）グローリー トラスト」の看板も見えた。0度方向に道路案内標識「西大泉敬老館 380m」「西大泉児童館 380m」と、人材募集らしき黄色い看板（",
     "batch": 479,
     "heading_deg": 0,
     "photo_date": "2025-06",
-    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=CEiClaSHL91f8i86A7QLQQ&heading=0"
+    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=CFInlrJ1R6nmOALSGMcdeA&heading=0"
    }
   },
   {
@@ -47222,18 +47032,18 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.595433,
-     35.761279
+     139.579884,
+     35.725238
     ]
    },
    "properties": {
-    "spot_id": 34473,
-    "pano_id": "C75rZScImCipLFLfPaIlJA",
+    "spot_id": 34472,
+    "pano_id": "C7N97wTOXsRPLnjOBofXdA",
     "finding": "発見。駐車場の壁に同一の赤いポスター3枚（うち1枚は植栽で一部隠れ）。ズームして判読した内容：「成果で応える。」、右下に「自民党」。ポスター下部の氏名らしき小さい文字は判読不可のため、氏名は記録しない（推測で補わない）。別途、柱看板「危険 出会いがしら事故多し」も確認した。ポスター3点",
     "batch": 479,
     "heading_deg": null,
     "photo_date": "2025-06",
-    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=C75rZScImCipLFLfPaIlJA"
+    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=C7N97wTOXsRPLnjOBofXdA"
    }
   },
   {
@@ -47241,18 +47051,18 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.577439,
-     35.748034
+     139.576555,
+     35.760039
     ]
    },
    "properties": {
-    "spot_id": 34476,
-    "pano_id": "C5rh-wwde5GOx34nJcX5uA",
+    "spot_id": 34475,
+    "pano_id": "C6Y9iifaebGYE364SXJfcA",
     "finding": "発見。住宅の窓に貼られた人物ポスター1枚をズームして判読：縦書き赤文字で「ふじい たかし」。政党名はこのポスターには見えず、上部・下部の小さい文字も判読不可。同じ敷地で、フェンスの同系の看板は「ふじい」まで読めたが下部はフェンスで隠れて判読不可。庭先に立てかけられた赤文字の看板らしきもの1枚と地面に置かれたポスターらしきもの、窓上の黄色い掲示物（「110番」と読める部分あり）は、いずれも内容は判読不可。ポスター2",
     "batch": 479,
     "heading_deg": null,
     "photo_date": "2025-06",
-    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=C5rh-wwde5GOx34nJcX5uA"
+    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=C6Y9iifaebGYE364SXJfcA"
    }
   },
   {
@@ -47260,18 +47070,18 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.582459,
-     35.743612
+     139.572079,
+     35.739901
     ]
    },
    "properties": {
-    "spot_id": 34481,
-    "pano_id": "C4jdfodpMqkSaf-Am7DsVA",
+    "spot_id": 34480,
+    "pano_id": "C51gMi24Hx6w-HwpHuHFBw",
     "finding": "発見。政治ポスター4点。緑色のポスター1枚（女性の顔写真）：右側縦書き「都民ファーストの」「都政を！」、下部「都民ファーストの会」。氏名は判読不可（右上の小さい文字も判読不可）。男性の顔写真のポスター：赤字と青字の縦書きで「すがわら一秀」。左端の小さい縦書きは判読不可。政党名の記載は読み取れず。白地のポスター：青字で「区政に」「新しい風」と読める2行。氏名・政党名は読み取れず。青色のポスター：「平均年収」「200",
     "batch": 479,
     "heading_deg": null,
     "photo_date": "2025-06",
-    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=C4jdfodpMqkSaf-Am7DsVA"
+    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=C51gMi24Hx6w-HwpHuHFBw"
    }
   },
   {
@@ -49407,6 +49217,25 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     139.580875,
+     35.72691
+    ]
+   },
+   "properties": {
+    "spot_id": 36513,
+    "pano_id": "-TuKFqxlyeHeFFYo3B-Z-A",
+    "finding": "発見。ポスター6点。0度〜90度方向の同じ塀沿い。180度・270度にはポスターは見えなかった。①緑色のポスター：男性の顔が見えるが白い紙がめくれて前面を覆い文字は判読不可。②ピンク色のポスター：「0円」と読めた。そのほかの文字は判読不可。③青・白色のポスター：上部に複数の顔、「山岸」と読めた。山岸の後の名前・政党名は判読不可。④赤色のポスター：男性の顔、「すがわら一秀」と読めた。政党名は判読不可。⑤赤色のポスタ",
+    "batch": 508,
+    "heading_deg": 0,
+    "photo_date": "2025-06",
+    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=-TuKFqxlyeHeFFYo3B-Z-A&heading=0"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      139.586387,
      35.730169
     ]
@@ -49414,30 +49243,11 @@
    "properties": {
     "spot_id": 36514,
     "pano_id": "-Tq029ryRipFJE0A2ZkULg",
-    "finding": "発見。ポスター6点。0度〜90度方向の同じ塀沿い。180度・270度にはポスターは見えなかった。①緑色のポスター：男性の顔が見えるが白い紙がめくれて前面を覆い文字は判読不可。②ピンク色のポスター：「0円」と読めた。そのほかの文字は判読不可。③青・白色のポスター：上部に複数の顔、「山岸」と読めた。山岸の後の名前・政党名は判読不可。④赤色のポスター：男性の顔、「すがわら一秀」と読めた。政党名は判読不可。⑤赤色のポスタ",
-    "batch": 508,
-    "heading_deg": 0,
-    "photo_date": "2025-06",
-    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=-Tq029ryRipFJE0A2ZkULg&heading=0"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     139.588583,
-     35.731329
-    ]
-   },
-   "properties": {
-    "spot_id": 36515,
-    "pano_id": "-TSyyRXKCygY-UrTW1w2TQ",
     "finding": "発見。ポスター2点。180度方向、住宅2階の手すりに掲げられたポスター2点。いずれも氏名は見えず、政党名は「公明党」と読めた。①ピンク色のポスター：「0円」「子育て」と読めた。「子育て」の後の文字は手すりで一部隠れて判読不可。下部に「公明党」。②緑色のポスター：「1人1万円」「家賃相場の6割」「ガソリン」「電気・ガス代」と読めた。下部に「公明党」。ほかに90度方向の遠方に白い掲示板らしきもの1点があり、拡大しても",
     "batch": 508,
     "heading_deg": 180,
     "photo_date": "2025-06",
-    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=-TSyyRXKCygY-UrTW1w2TQ&heading=180"
+    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=-Tq029ryRipFJE0A2ZkULg&heading=180"
    }
   },
   {
@@ -49445,18 +49255,18 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.571123,
-     35.754861
+     139.570896,
+     35.757605
     ]
    },
    "properties": {
-    "spot_id": 36532,
-    "pano_id": "-NO4_FqKhJpnHEiRIBPHkA",
+    "spot_id": 36531,
+    "pano_id": "-OXJdCSHEOJb3w4SkTVZ0g",
     "finding": "発見。ポスター8点。畑の脇の掲示板と塀に並ぶポスター群。0度方向：掲示板2基、各1枚の2人連名ポスター。①「小林けんじ」「公明党」（上段）／「川村ゆうだい」（下段）。②「やまぎし一生」「衆議院議員」（左）／「ふるやま」「東京都議会議員」（右、姓のみ読めた。名の部分は判読不可）／「立憲民主党」。90度方向：塀に5点。①「すがわら一秀」「命をまもる政治」（政党名は見えなかった）。②「自民党 広報板」「加藤勝信」「しば",
     "batch": 508,
     "heading_deg": 0,
     "photo_date": "2025-06",
-    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=-NO4_FqKhJpnHEiRIBPHkA&heading=0"
+    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=-OXJdCSHEOJb3w4SkTVZ0g&heading=0"
    }
   },
   {
@@ -49464,18 +49274,18 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.579798,
-     35.728639
+     139.570187,
+     35.745289
     ]
    },
    "properties": {
-    "spot_id": 36552,
-    "pano_id": "-DdUepcGA7BTtIrkgNuhpw",
+    "spot_id": 36551,
+    "pano_id": "-DfJdvNn8JKPHmf2tbLH0Q",
     "finding": "発見。ポスター1点。0度方向の掲示板・フェンス（90度方向の端にも同じ掲示板が見えたが同一のものとして数えない）。右側のピンク・白の政治ポスター1点：上部に「小川けいこ掲示板」、左上に「自民党」、左端縦書きに「東京都議会議員」と読めた。男性と女性の顔写真が2人並び、大きな文字で「佐藤 まさひさ」「小川 けいこ」と読めた。下部に「守るべき人がいる 新しい風を、東京に！」「裏金NO 大改革」と読めた。最下部の細かい文",
     "batch": 508,
     "heading_deg": 0,
     "photo_date": "2025-06",
-    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=-DdUepcGA7BTtIrkgNuhpw&heading=0"
+    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=-DfJdvNn8JKPHmf2tbLH0Q&heading=0"
    }
   },
   {
@@ -49483,18 +49293,18 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.576399,
-     35.754776
+     139.576757,
+     35.742685
     ]
    },
    "properties": {
-    "spot_id": 36566,
-    "pano_id": "-8z3SuXLaX3PLQqQnjuZxQ",
+    "spot_id": 36565,
+    "pano_id": "-9adt_43J5S3N902xH-2cg",
     "finding": "発見。ポスター1点。0度方向（約30度方向の白塀）にオレンジ地の男性顔写真ポスター。右側に縦書きで「石黒たつお」と読めた。政党名は左上・右端・下部の小文字が潰れて判読不可のため断定しない。90度方向のフェンスの白い小看板らしきものは文字判読不可、人物写真のない小さな掲示でポスター様のものではない。90度・180度・270度方向に政治ポスターは見えなかった。ポスター1点",
     "batch": 508,
     "heading_deg": 0,
     "photo_date": "2025-06",
-    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=-8z3SuXLaX3PLQqQnjuZxQ&heading=0"
+    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=-9adt_43J5S3N902xH-2cg&heading=0"
    }
   },
   {
@@ -59648,6 +59458,25 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     139.59363,
+     35.727406
+    ]
+   },
+   "properties": {
+    "spot_id": 41835,
+    "pano_id": "XIZQwiaFxJyimP7y-2D3OQ",
+    "finding": "発見。ポスター1点＋判読不可1点。90度方向（ズーム時に中心となったのは約154度付近）の階段横の塀に、青い人物ポスター。氏名「小林けんじ」、下部に政党名「公明党」と読めた。右端の縦書きの文字は判読不可。180度方向の左端にも同じポスターが見えた（同一のもの）。0度方向にポスターは見えなかった。270度方向（再確認）：通学路の緑色標識と住所表示板のほか、遠方の塀に小さい赤い掲示らしきものが1件あり、ズームしても判",
+    "batch": 582,
+    "heading_deg": 90,
+    "photo_date": "2024-11",
+    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=XIZQwiaFxJyimP7y-2D3OQ&heading=90"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      139.615252,
      35.761953
     ]
@@ -59655,30 +59484,11 @@
    "properties": {
     "spot_id": 41836,
     "pano_id": "XHuUA8xgNWavnBpxHvyiLA",
-    "finding": "発見。ポスター1点＋判読不可1点。90度方向（ズーム時に中心となったのは約154度付近）の階段横の塀に、青い人物ポスター。氏名「小林けんじ」、下部に政党名「公明党」と読めた。右端の縦書きの文字は判読不可。180度方向の左端にも同じポスターが見えた（同一のもの）。0度方向にポスターは見えなかった。270度方向（再確認）：通学路の緑色標識と住所表示板のほか、遠方の塀に小さい赤い掲示らしきものが1件あり、ズームしても判",
-    "batch": 582,
-    "heading_deg": 90,
-    "photo_date": "2024-11",
-    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=XHuUA8xgNWavnBpxHvyiLA&heading=90"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     139.612828,
-     35.765508
-    ]
-   },
-   "properties": {
-    "spot_id": 41837,
-    "pano_id": "XHSw5mwxWL1zhiuFU7TFhw",
     "finding": "発見。ポスター1点。180度方向、住宅の外階段横に青地の人物ポスターがあり、拡大して「小林けんじ」と読めた（縦書き、人物写真付き）。ポスター下部の小さい文字（政党名らしきもの）は拡大しても判読できず、政党名は判読不可。他の3方向にはポスター・看板・広報板らしきものは見えなかった（90度方向の電柱の緑色「通学路 文」標識のみ）。ポスター1点",
     "batch": 582,
     "heading_deg": 180,
     "photo_date": "2024-11",
-    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=XHSw5mwxWL1zhiuFU7TFhw&heading=180"
+    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=XHuUA8xgNWavnBpxHvyiLA&heading=180"
    }
   },
   {
@@ -59686,18 +59496,18 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.617863,
-     35.762208
+     139.642611,
+     35.734297
     ]
    },
    "properties": {
-    "spot_id": 41841,
-    "pano_id": "XEwOVPolXUo1FKyaSkLUwQ",
+    "spot_id": 41840,
+    "pano_id": "XF5d67DDRWBqQvkqPwsrMQ",
     "finding": "発見。ポスター3枚。0度方向のフェンスにピンク色のポスター3枚。「とや 英津子」「日本共産党」と読めた。ポスターの細字は判読不可。90度方向の遠方の青い看板は判読不可。他の方向に新たなポスターはなし。ポスター3枚",
     "batch": 582,
     "heading_deg": 0,
     "photo_date": "2024-11",
-    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=XEwOVPolXUo1FKyaSkLUwQ&heading=0"
+    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=XF5d67DDRWBqQvkqPwsrMQ&heading=0"
    }
   },
   {
@@ -59705,18 +59515,18 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.6208,
-     35.744363
+     139.656155,
+     35.731798
     ]
    },
    "properties": {
-    "spot_id": 41843,
-    "pano_id": "XELMrSOK2qpn4PcM5yPVjA",
+    "spot_id": 41842,
+    "pano_id": "XEpTkj_kO8ZJ4hn4EBlYpA",
     "finding": "発見。ポスター4点＋判読不可1点。90度方向の遠方の壁にポスターが並んでいた。ズームして「すがわら一秀」（2枚）、「藤井とものり」（1枚）、緑のポスターに「はしくち」「都民ファースト」と読めた（はしくちの名は判読不可）。緑ポスターの下に重なる「小」までしか見えないポスター1枚は判読不可。すがわら・藤井の政党名は見えず判読不可。他の3方向にポスターはなし。ポスター4点＋判読不可1点",
     "batch": 582,
     "heading_deg": 90,
     "photo_date": "2024-11",
-    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=XELMrSOK2qpn4PcM5yPVjA&heading=90"
+    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=XEpTkj_kO8ZJ4hn4EBlYpA&heading=90"
    }
   },
   {
@@ -59724,18 +59534,18 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.650577,
-     35.74424
+     139.642371,
+     35.747532
     ]
    },
    "properties": {
-    "spot_id": 41845,
-    "pano_id": "XE7JKzuuFwG4Mxczi8xH8A",
+    "spot_id": 41844,
+    "pano_id": "XEJHxLSVVxaDU2mqMFYASQ",
     "finding": "発見。ポスター1枚。180度方向のブロック塀に青地のポスター1枚。「小林けんじ」と読めた。政党名は見えず。他の3方向にポスターはなし。ポスター1枚",
     "batch": 582,
     "heading_deg": 180,
     "photo_date": "2024-11",
-    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=XE7JKzuuFwG4Mxczi8xH8A&heading=180"
+    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=XEJHxLSVVxaDU2mqMFYASQ&heading=180"
    }
   },
   {
@@ -59743,18 +59553,37 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.638012,
-     35.744138
+     139.63399,
+     35.756909
     ]
    },
    "properties": {
-    "spot_id": 41893,
-    "pano_id": "WwF6kQMeTavGkcC0CNjc0w",
+    "spot_id": 41892,
+    "pano_id": "WwgybzjhKM6bYbuqZaqOdA",
     "finding": "発見。ポスター5点。270度方向、塀に貼られた選挙ポスター群をズームして判読：小林けんじ（2枚）、安藤たかお、藤井とものり。左端にも藤井とものりのポスターが一部見えた。政党名は細部が判読できず断定しない。0度・90度・180度では選挙ポスターは見えなかった。ポスター5点（うち1点は一部のみ見えたが「藤井とものり」と読めたため数えた）",
     "batch": 582,
     "heading_deg": 270,
     "photo_date": "2024-11",
-    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=WwF6kQMeTavGkcC0CNjc0w&heading=270"
+    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=WwgybzjhKM6bYbuqZaqOdA&heading=270"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.634133,
+     35.739543
+    ]
+   },
+   "properties": {
+    "spot_id": 41898,
+    "pano_id": "WvPGE44hW212g8cya_7J4A",
+    "finding": "発見。ポスター2点。南東方向（約150度）の住宅敷地内の機器に貼られたピンクのポスター「日本共産党・東京都議会議員・とや英津子」（「子ども ジェンダー まちづくり」「みんなの声生きるまち東京を」と併記）。南方向（約172度）の青地のポスターも同内容（「とや」「東京都議会議員 英津子」と判読）。そのほか、北東方向の電柱の赤青の縦型標識と西方向遠方の青い看板らしきものはズームしたが文字は判読不可。ポスター2点",
+    "batch": 582,
+    "heading_deg": 150,
+    "photo_date": "2024-11",
+    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=WvPGE44hW212g8cya_7J4A&heading=150"
    }
   },
   {
@@ -59769,30 +59598,11 @@
    "properties": {
     "spot_id": 41899,
     "pano_id": "WuECXnR2eAaTOJ_5DaWY0A",
-    "finding": "発見。ポスター2点。南東方向（約150度）の住宅敷地内の機器に貼られたピンクのポスター「日本共産党・東京都議会議員・とや英津子」（「子ども ジェンダー まちづくり」「みんなの声生きるまち東京を」と併記）。南方向（約172度）の青地のポスターも同内容（「とや」「東京都議会議員 英津子」と判読）。そのほか、北東方向の電柱の赤青の縦型標識と西方向遠方の青い看板らしきものはズームしたが文字は判読不可。ポスター2点",
-    "batch": 582,
-    "heading_deg": 150,
-    "photo_date": "2024-11",
-    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=WuECXnR2eAaTOJ_5DaWY0A&heading=150"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     139.650838,
-     35.766488
-    ]
-   },
-   "properties": {
-    "spot_id": 41900,
-    "pano_id": "WtzoMutNgmmq4ftpTCotKQ",
     "finding": "発見。ポスター2枚＋判読不可1点。180度方向：ピンク地と青地のポスター2枚をズームで確認。いずれも同一人物の顔写真付きで、読めたとおり「とや英津子」「東京都議会議員」「日本共産党」。下段ピンク地ポスター左端に縦書きで「日本共産党」、上部に「子ども」「ジェンダー」等の小文字と「みんなの声生きるまち東京を」と読めた。270度方向：石神井川沿いの道路・住宅・樹木のみ。遠方の青いものは拡大するとフェンスに掛けた青いシー",
     "batch": 582,
     "heading_deg": 180,
     "photo_date": "2024-11",
-    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=WtzoMutNgmmq4ftpTCotKQ&heading=180"
+    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=WuECXnR2eAaTOJ_5DaWY0A&heading=180"
    }
   },
   {
@@ -59914,6 +59724,25 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     139.622079,
+     35.75263
+    ]
+   },
+   "properties": {
+    "spot_id": 41997,
+    "pano_id": "W8vuWiewD_0cGSzIJKE-mA",
+    "finding": "発見。ポスター1点＋判読不可1点。270度方向、住宅のブロック塀に、青地にスーツ姿の男性の顔写真のポスター1枚を確認し、ズームして判読した。氏名は「小林けんじ」。政党名はポスター内に読めるものがなく、判読不可。その隣の掲示板の白い紙は文字が判読できなかった。他の3方向には政治ポスターは見えなかった（防火水槽の標識、自動販売機のみ）。ポスター1点＋判読不可1点",
+    "batch": 584,
+    "heading_deg": 270,
+    "photo_date": "2024-11",
+    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=W8vuWiewD_0cGSzIJKE-mA&heading=270"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      139.603446,
      35.767361
     ]
@@ -59921,30 +59750,11 @@
    "properties": {
     "spot_id": 41998,
     "pano_id": "W8OooHaF63vqiB1kSX5VjQ",
-    "finding": "発見。ポスター1点＋判読不可1点。270度方向、住宅のブロック塀に、青地にスーツ姿の男性の顔写真のポスター1枚を確認し、ズームして判読した。氏名は「小林けんじ」。政党名はポスター内に読めるものがなく、判読不可。その隣の掲示板の白い紙は文字が判読できなかった。他の3方向には政治ポスターは見えなかった（防火水槽の標識、自動販売機のみ）。ポスター1点＋判読不可1点",
-    "batch": 584,
-    "heading_deg": 270,
-    "photo_date": "2024-11",
-    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=W8OooHaF63vqiB1kSX5VjQ&heading=270"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     139.625306,
-     35.764532
-    ]
-   },
-   "properties": {
-    "spot_id": 41999,
-    "pano_id": "W7k8m_zfGvF94a8gh6Yt9A",
     "finding": "発見。ポスター6点＋判読不可数点。別荘橋通り。0度方向の塀・フェンス沿いに政治ポスターが多数並んでいた。ズームして判読したものは次のとおり。「村松一希」（ふりがな「かずき」）—「都民ファーストの会」「東京都議会議員」「30年後目線の政策を！」と読めた。同じポスターが複数枚あった（2枚として計上）。「山岸」— 姓のみ読めた。ふりがな「やまぎし」が読めたが、名は草に隠れて判読不可。政党名は判読不可。「藤井とものり」—",
     "batch": 584,
     "heading_deg": 0,
     "photo_date": "2024-11",
-    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=W7k8m_zfGvF94a8gh6Yt9A&heading=0"
+    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=W8OooHaF63vqiB1kSX5VjQ&heading=0"
    }
   },
   {
@@ -59952,18 +59762,18 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.66674,
-     35.758324
+     139.613158,
+     35.743049
     ]
    },
    "properties": {
-    "spot_id": 42002,
-    "pano_id": "W6eLwh6DjP2S3zbbZ3paqA",
+    "spot_id": 42001,
+    "pano_id": "W6pdpmatdwaPjbADX1YhiA",
     "finding": "発見。ポスター3点＋判読不可3点。Times駐車場のフェンスに貼られた人物ポスター群をズームして確認した。読めた文字は次のとおり（政党名はポスター上部の小文字が判読できず、推測しない）。中央の眼鏡の男性ポスター：「山岸一生」。女性ポスター（赤字縦書き）：「やまがあけみ」。緑字縦書き：「大河内」（姓のみ読めた。名の部分は判読不可）。次の男性ポスター（赤字縦書き）：「しばさ」まで読めた。以降は車に隠れて判読不可。右端",
     "batch": 584,
     "heading_deg": null,
     "photo_date": "2024-11",
-    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=W6eLwh6DjP2S3zbbZ3paqA"
+    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=W6pdpmatdwaPjbADX1YhiA"
    }
   },
   {
@@ -59971,18 +59781,18 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.589581,
-     35.744889
+     139.646507,
+     35.761481
     ]
    },
    "properties": {
-    "spot_id": 42015,
-    "pano_id": "VzjSO4J8nzv-mIp7kv541w",
+    "spot_id": 42014,
+    "pano_id": "W-y9Q-XdVOG5ZcMkkL_twA",
     "finding": "発見。ポスター1点。90度方向、レンガ塀に貼られた青地のポスターに男性の顔写真があり、縦書きで「小林けんじ」と読めた（ズームして再確認）。政党名は読めず、氏名の横の小さな縦書き文字も判読できなかった。180度方向のクリーニング店の看板は商業看板のため発見としない。ポスター1点",
     "batch": 584,
     "heading_deg": 90,
     "photo_date": "2024-11",
-    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=VzjSO4J8nzv-mIp7kv541w&heading=90"
+    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=W-y9Q-XdVOG5ZcMkkL_twA&heading=90"
    }
   },
   {
@@ -59990,18 +59800,18 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.659591,
-     35.745054
+     139.652459,
+     35.761991
     ]
    },
    "properties": {
-    "spot_id": 42021,
-    "pano_id": "Vxtwzc7_nZdGe_M4s-1Nqw",
+    "spot_id": 42020,
+    "pano_id": "Vy20H4zsDFPBBuoAUO5Q6A",
     "finding": "発見。ポスター2枚。塀・90度方向付近。1.「やまかわあけみ」— 上部に「東京都議会議員」、下部に「“生涯福祉”実現の都政へ!!」と読めた。政党名は読み取れなかった。2.「安藤たかお」— 右上に「自民党 公認」、中央に「安藤たかお」「医師の視点で政治を診る」、右端に「比例代表は自民党」、下部に「衆議院議員候補」と読めた。なお隣の「七五三」のポスターと森屋興業の会社看板は政治ポスターではない。ポスター2枚",
     "batch": 584,
     "heading_deg": 90,
     "photo_date": "2024-11",
-    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Vxtwzc7_nZdGe_M4s-1Nqw&heading=90"
+    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Vy20H4zsDFPBBuoAUO5Q6A&heading=90"
    }
   },
   {
@@ -60009,18 +59819,18 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.637078,
-     35.761138
+     139.653695,
+     35.733236
     ]
    },
    "properties": {
-    "spot_id": 42023,
-    "pano_id": "VwqSGgtumgrYNWiL6VkE7w",
+    "spot_id": 42022,
+    "pano_id": "Vxqb7RTTA4hot-5LVQvxLw",
     "finding": "発見。ポスター3枚。1. ブロック塀のポスター（0度方向）：「やまかわあけみ」と読めた。政党名はこのパノラマでは読み取れなかった。同じ塀に横向きの「やまかわあけみ」も1枚あった。2. 門柱のポスター（90度方向）：男性の顔写真と緑字で「安藤たかお」と読めた。政党名はこのパノラマでは読み取れなかった。防犯連絡所などの表示は政治ポスターではない。ポスター3枚",
     "batch": 584,
     "heading_deg": 0,
     "photo_date": "2024-11",
-    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=VwqSGgtumgrYNWiL6VkE7w&heading=0"
+    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Vxqb7RTTA4hot-5LVQvxLw&heading=0"
    }
   },
   {
@@ -60028,18 +59838,18 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.605363,
-     35.742634
+     139.604851,
+     35.74259
     ]
    },
    "properties": {
-    "spot_id": 42028,
-    "pano_id": "VuhmqRY8pCUZ5nSRocDIvg",
+    "spot_id": 42027,
+    "pano_id": "Vup88DEaBZJrqZ_icwtBkA",
     "finding": "発見。ポスター1点。0度方向（270度方向からも遠方に同じものが見えた）、左側の建物壁に男性の顔写真のポスターがあり、赤地に縦書きで「すがわら一秀」と読めた。ポスターの左右の小さな文字は判読できず、政党名は読めなかったため記載しない。ポスター1点",
     "batch": 584,
     "heading_deg": 0,
     "photo_date": "2024-11",
-    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=VuhmqRY8pCUZ5nSRocDIvg&heading=0"
+    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Vup88DEaBZJrqZ_icwtBkA&heading=0"
    }
   },
   {
@@ -60047,18 +59857,18 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.629711,
-     35.738841
+     139.622957,
+     35.739728
     ]
    },
    "properties": {
-    "spot_id": 42033,
-    "pano_id": "Vscb5i_qtTaYtpHM-wkzbw",
-    "finding": "発見。ポスター1点＋判読不可1点。0度方向の遠方の塀に、人物の顔があるポスター2枚が並んでいた。左のポスター：氏名「山加朱美」と読めた。左側の縦書きは「やまかあけみ」と読めた。政党名は判読できなかった。右のポスター：縦書きで「安藤」と読める部分があったが、氏名の続きと政党名は判読できなかった。顔はぼやけていた。姓のみのため、バッチ582[41873]の先例に沿い右のポスターは判読不可として計上した。90・180・",
+    "spot_id": 42032,
+    "pano_id": "VtFFBYt0Kkt__hK2NO35Cg",
+    "finding": "発見。ポスター1点＋判読不可1点。0度方向の遠方の塀に、人物の顔があるポスター2枚が並んでいた。左のポスター：氏名「山加朱美」と読めた。左側の縦書きは「やまかあけみ」と読めた。政党名は判読できなかった。右のポスター：縦書きで「安藤」と読める部分があったが、氏名の続きと政党名は判読できなかった。顔はぼやけていた。姓のみのため、バッチ582[41872]の先例に沿い右のポスターは判読不可として計上した。90・180・",
     "batch": 584,
     "heading_deg": 0,
     "photo_date": "2024-11",
-    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Vscb5i_qtTaYtpHM-wkzbw&heading=0"
+    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=VtFFBYt0Kkt__hK2NO35Cg&heading=0"
    }
   },
   {
@@ -60066,18 +59876,18 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.638784,
-     35.75509
+     139.639583,
+     35.75701
     ]
    },
    "properties": {
-    "spot_id": 42042,
-    "pano_id": "VoPLM4PrlWKWvSGfpicDqw",
+    "spot_id": 42041,
+    "pano_id": "Vooom7VIKF7erRo_8nVKBg",
     "finding": "発見。ポスター2点。90度方向（ズーム時は約102度）の建物壁面の掲示板に、男性の顔写真・青地のポスターが同じもの2枚並んでおり、「小林けんじ」と読めた。掲示板の上部には「公明党」と「さかい妙子」と読めた。ポスター内の小さい縦書き文字と、「公明党」と「さかい妙子」の間の小さい文字は判読できなかったため、推測して記載しない。180度方向にも同じポスターが小さく見えたが、別件としては数えていない。0度・270度方向に",
     "batch": 584,
     "heading_deg": 90,
     "photo_date": "2024-11",
-    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=VoPLM4PrlWKWvSGfpicDqw&heading=90"
+    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Vooom7VIKF7erRo_8nVKBg&heading=90"
    }
   },
   {
@@ -60085,18 +59895,18 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.634724,
-     35.737943
+     139.63222,
+     35.750187
     ]
    },
    "properties": {
-    "spot_id": 42047,
-    "pano_id": "Vno_uaqVeWaIBUeqotSW6A",
+    "spot_id": 42046,
+    "pano_id": "Vnt6bDvAlC8HAnJra4kBgA",
     "finding": "発見。ポスター2点＋判読不可1点。180〜270度方向、フェンスに貼られた人物ポスター2枚を確認し、ズームして判読した。左のポスター（女性の顔写真）：「やまかあけみ」と読めた。右のポスター（眼鏡の男性の顔写真）：「しばさき」と読めた。下の小さい文字と、上部の緑色の帯の白い文字（政党名らしきもの）は判読できなかったため、政党名は断定しない。右のポスターのさらに右に白い掲示物も見えたが、文字は判読できなかった。ポスタ",
     "batch": 584,
     "heading_deg": 270,
     "photo_date": "2024-11",
-    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Vno_uaqVeWaIBUeqotSW6A&heading=270"
+    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Vnt6bDvAlC8HAnJra4kBgA&heading=270"
    }
   },
   {
@@ -67514,18 +67324,18 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.636646,
-     35.737336
+     139.637546,
+     35.76162
     ]
    },
    "properties": {
-    "spot_id": 46518,
-    "pano_id": "-v6mEJz3JvW-HNPor3mw7w",
+    "spot_id": 46517,
+    "pano_id": "-wjPaxNU8NX411VmxB_NSw",
     "finding": "発見。ポスター2点。180度方向、れんが壁に政治ポスター2点。氏名「小林けんじ」（2点とも青地に白字で縦書き）、肩書らしき小文字「東京都議会議員」、右側ポスターの端に「未来に責任・安全・安心の東京へ」と読める文字。政党名は表示・判読できず判読不可。ポスター下のカラー掲示はごみ分別表で、広報板なし。270度方向の端にも同じ2点が見えたが、別物ではなく同一の2点。ポスター2点",
     "batch": 647,
     "heading_deg": 180,
     "photo_date": "2024-11",
-    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=-v6mEJz3JvW-HNPor3mw7w&heading=180"
+    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=-wjPaxNU8NX411VmxB_NSw&heading=180"
    }
   },
   {
@@ -67533,18 +67343,18 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.617425,
-     35.752225
+     139.646261,
+     35.725332
     ]
    },
    "properties": {
-    "spot_id": 46520,
-    "pano_id": "-umtYdbFncCVi8gIcBfQ2Q",
+    "spot_id": 46519,
+    "pano_id": "-uuSxHa9JgkWxCO4s524lQ",
     "finding": "発見。ポスター2点。90度方向、右側の塀にポスター2枚。右の1枚は「立憲民主党」「ながつま 昭」、左の1枚は2連で「西沢けいた」「ながつま 昭」「立憲民主党」と読めた。180度方向の遠方にも女性の顔写真付きポスター1枚が見えたが、「久保り…」までしか読めず政党名も不明のため判読不可。広報板なし。ポスター2点＋判読不可1点",
     "batch": 647,
     "heading_deg": 90,
     "photo_date": "2024-11",
-    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=-umtYdbFncCVi8gIcBfQ2Q&heading=90"
+    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=-uuSxHa9JgkWxCO4s524lQ&heading=90"
    }
   },
   {
@@ -67552,18 +67362,37 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.656973,
-     35.739155
+     139.655856,
+     35.759688
     ]
    },
    "properties": {
-    "spot_id": 46536,
-    "pano_id": "-n22K3Y0fQSsGKIqUQWUEQ",
+    "spot_id": 46535,
+    "pano_id": "-noAAikilSlAbDVezo4DGw",
     "finding": "発見。ポスター1点。0度方向、シャッター建物脇の壁面に縦型ポスター1点。氏名「藤井とものり」、左上に小さく政党名「立憲民主党」と読めた。顔写真付きの青地のポスター。ほかの3方向には政治ポスターは見えなかった。広報板なし。ポスター1点",
     "batch": 647,
     "heading_deg": 0,
     "photo_date": "2024-11",
-    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=-n22K3Y0fQSsGKIqUQWUEQ&heading=0"
+    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=-noAAikilSlAbDVezo4DGw&heading=0"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.64675,
+     35.740058
+    ]
+   },
+   "properties": {
+    "spot_id": 46550,
+    "pano_id": "-hUJQT_JLsb8et9gEg9ZrA",
+    "finding": "発見。ポスター1点。90度方向、住宅フェンスにポスター1点。読めた文字「小川けいこ」「心つなげる東京に」。政党名は判読不可。広報板なし。ポスター1点",
+    "batch": 647,
+    "heading_deg": 90,
+    "photo_date": "2024-11",
+    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=-hUJQT_JLsb8et9gEg9ZrA&heading=90"
    }
   },
   {
@@ -67578,30 +67407,11 @@
    "properties": {
     "spot_id": 46551,
     "pano_id": "-gVEJ8sS7Wn_OaSRZ_4FfA",
-    "finding": "発見。ポスター1点。90度方向、住宅フェンスにポスター1点。読めた文字「小川けいこ」「心つなげる東京に」。政党名は判読不可。広報板なし。ポスター1点",
-    "batch": 647,
-    "heading_deg": 90,
-    "photo_date": "2024-11",
-    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=-gVEJ8sS7Wn_OaSRZ_4FfA&heading=90"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     139.650235,
-     35.757291
-    ]
-   },
-   "properties": {
-    "spot_id": 46552,
-    "pano_id": "-gPa3Ec6yZwHCAk3erxAiQ",
     "finding": "発見。ポスター6点以上。270度方向、建物前のフェンスにポスター群少なくとも6点。読めた文字「石黒たつお」「しもた玲」「自民党」「ひろふみ」（姓は判読不可）。ほかに判読不可のポスター複数あり。広報板なし。ポスター6点以上＋判読不可数点",
     "batch": 647,
     "heading_deg": 270,
     "photo_date": "2024-11",
-    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=-gPa3Ec6yZwHCAk3erxAiQ&heading=270"
+    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=-gVEJ8sS7Wn_OaSRZ_4FfA&heading=270"
    }
   },
   {
@@ -67609,18 +67419,18 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.668509,
-     35.759342
+     139.66087,
+     35.757038
     ]
    },
    "properties": {
-    "spot_id": 46562,
-    "pano_id": "-ajocMeuiZoxQkJACnjpMw",
+    "spot_id": 46561,
+    "pano_id": "-b1KnWDBK55YaSoxr-rQFg",
     "finding": "発見。ポスター約14点。0度方向の左側、建物の壁・シャッターに約14点のポスターが貼られていた（広報板ではなく壁への貼付）。下段で読めたもの：「小林けんじ」3点（うち1点は一部のみ）、「井上とものり」1点、「奥村よしひろ」1点。上段は「希望の未来は、実現できる。」「公明党」と読めたポスターが少なくとも2点あったが、氏名は判読不可。そのほか白い2人顔ポスター、緑色ポスター、小さい「やなせ」らしきポスター等があり、氏",
     "batch": 647,
     "heading_deg": 0,
     "photo_date": "2024-11",
-    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=-ajocMeuiZoxQkJACnjpMw&heading=0"
+    "streetview_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=-b1KnWDBK55YaSoxr-rQFg&heading=0"
    }
   },
   {
